@@ -475,11 +475,16 @@ export function useSceneInteraction(
   // In-world "New session" sign - creates a chat slot; the new agent enters
   // the scene through the live slot state. Rendered only when sources are wired.
   const [creating, setCreating] = useState(false)
+  const [createError, setCreateError] = useState('')
   const createSession = useCallback(async () => {
     setCreating(true)
+    setCreateError('')
     try {
       await hostRef.current?.create()
-    } catch { /* button re-enables; slot list unchanged */ }
+    } catch (err) {
+      // The button re-enables and no agent joins, so the refusal is said here.
+      setCreateError((err instanceof Error && err.message) || i18nT('pages.chatPage.unknown_error'))
+    }
     setCreating(false)
   }, [])
   // Mirrors MAX_AGENTS in useAgentSync (kept local so tests can mock that module)
@@ -501,6 +506,20 @@ export function useSceneInteraction(
     >
       {creating ? i18nT('hooks.useSceneInteraction.summoning') : i18nT('hooks.useSceneInteraction.new_session')}
     </button>
+  ) : null
+  // The agent hand-off opens a chat, which would discard an unsent draft in the
+  // open thread popover's composer, so it is offered only while no popover is open.
+  const spawnErrorEl = sources && createError ? (
+    <div style={{ position: 'absolute', right: 10, bottom: 40, zIndex: 8, maxWidth: 280, background: 'rgba(10,10,20,0.85)', borderRadius: 6 }}>
+      <ErrorNotice
+        variant="inline"
+        message={createError}
+        onDismiss={() => setCreateError('')}
+        askAgent={!threadView}
+        className="mc-aw-notice mc-aw-boxed mc-aw-red"
+        testId="scene-create-error"
+      />
+    </div>
   ) : null
 
   const tooltipEl = tooltip && !threadView ? (
@@ -685,6 +704,7 @@ export function useSceneInteraction(
         {tooltipEl}
         {threadViewEl}
         {spawnEl}
+        {spawnErrorEl}
       </>
     ),
   }

@@ -97,5 +97,9 @@ declare module '@kirocrew/app-sdk/ui' {
     className?: string
     testId?: string
     report?: unknown
+    /** Draws a dismiss control that calls this. */
+    onDismiss?: () => void
+    /** Offers "Ask the agent", which opens a chat with the error attached. */
+    askAgent?: boolean
   }>
 }

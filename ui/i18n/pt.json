@@ -51,7 +51,8 @@
   "pages": {
     "chatPage": {
       "delivery_unconfirmed": "Entrega não confirmada: seu texto voltou para a caixa de composição; verifique a conversa antes de enviar novamente.",
-      "send_failed_with_error": "Falha ao enviar: {{error}}"
+      "send_failed_with_error": "Falha ao enviar: {{error}}",
+      "unknown_error": "erro desconhecido"
     },
     "scenes": {
       "config": {

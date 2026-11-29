@@ -1378,6 +1378,47 @@ describe('useSceneInteraction - New session sign', () => {
     fireEvent.click(screen.getByRole('button', { name: signName }))
     await flush()
     expect(screen.getByRole('button', { name: signName })).not.toBeDisabled()
+    // The refusal is said, not swallowed: nothing joined the scene.
+    expect(screen.getByTestId('scene-create-error')).toHaveTextContent('no room')
+    // With no thread popover open there is no draft to lose, so the hand-off is offered.
+    expect(screen.getByTestId('scene-create-error')).toHaveAttribute('data-ask-agent', 'yes')
+  })
+
+  it('says the unknown-error text for a refusal with no message, and clears on dismiss and on the next press', async () => {
+    apiMocks.createChatSlot.mockRejectedValueOnce({})
+    renderScene({ sources: [] })
+    const sign = screen.getByRole('button', { name: signName })
+    fireEvent.click(sign)
+    await flush()
+    expect(screen.getByTestId('scene-create-error')).toHaveTextContent(i18nT('pages.chatPage.unknown_error'))
+
+    fireEvent.click(screen.getByRole('button', { name: 'Dismiss' }))
+    expect(screen.queryByTestId('scene-create-error')).not.toBeInTheDocument()
+
+    apiMocks.createChatSlot.mockRejectedValueOnce(new Error('no room'))
+    fireEvent.click(sign)
+    await flush()
+    expect(screen.getByTestId('scene-create-error')).toHaveTextContent('no room')
+
+    // A new press withdraws the old refusal at once; a create that works says nothing.
+    fireEvent.click(sign)
+    expect(screen.queryByTestId('scene-create-error')).not.toBeInTheDocument()
+    await flush()
+    expect(apiMocks.createChatSlot).toHaveBeenCalledTimes(3)
+    expect(screen.queryByTestId('scene-create-error')).not.toBeInTheDocument()
+  })
+
+  it('withdraws the agent hand-off while a thread popover is open, so its draft is not lost', async () => {
+    apiMocks.createChatSlot.mockRejectedValue(new Error('no room'))
+    renderScene({ sources: [source({ id: 'slot-a' })] })
+    fireEvent.click(screen.getByRole('button', { name: signName }))
+    await flush()
+    expect(screen.getByTestId('scene-create-error')).toHaveAttribute('data-ask-agent', 'yes')
+
+    await clickAt(100, 100)
+    expect(screen.getByRole('dialog')).toBeInTheDocument()
+    expect(screen.getByTestId('scene-create-error')).toHaveTextContent('no room')
+    expect(screen.getByTestId('scene-create-error')).not.toHaveAttribute('data-ask-agent')
   })
 
   it('is disabled with an occupancy hint once the world is full', () => {

@@ -51,7 +51,8 @@
   "pages": {
     "chatPage": {
       "delivery_unconfirmed": "Delivery not confirmed: your text is back in the composer; check the conversation above before sending it again.",
-      "send_failed_with_error": "Send failed: {{error}}"
+      "send_failed_with_error": "Send failed: {{error}}",
+      "unknown_error": "unknown error"
     },
     "scenes": {
       "config": {

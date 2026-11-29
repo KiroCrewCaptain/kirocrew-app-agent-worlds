@@ -18,6 +18,7 @@ export const AW_CSS = `
 .mc-aw-overlay-btn { background-color:rgb(0 0 0 / 0.55); transition:color .15s, background-color .15s; }
 .mc-aw-overlay-btn:hover { background-color:rgb(0 0 0 / 0.75); }
 .mc-aw-notice { padding:0 0.5rem 0.375rem; }
+.mc-aw-notice.mc-aw-boxed { padding:0.375rem 0.5rem; }
 .mc-aw-notice.mc-aw-danger, .mc-aw-notice.mc-aw-danger * { color:var(--danger) !important; }
 .mc-aw-notice.mc-aw-red, .mc-aw-notice.mc-aw-red * { color:#f88 !important; }
 .mc-aw-warn { display:flex; align-items:flex-start; gap:0.375rem; padding:0 0.5rem 0.375rem; font-size:12px; }
