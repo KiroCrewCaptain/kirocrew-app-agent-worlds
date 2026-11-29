@@ -1999,7 +1999,8 @@ function useAgentSync(host) {
 		waitingForInput: s.waitingForInput,
 		pendingApproval: s.pendingApproval ? {
 			tool: s.pendingApproval.tool,
-			approval: s.pendingApproval
+			approval: s.pendingApproval,
+			rejectOnly: s.pendingApproval.rejectOnly === true
 		} : null
 	})), [host.sessions]);
 	useEffect(() => {
@@ -3259,7 +3260,7 @@ function useSceneInteraction(canvasRef, agentsRef, W, H, theme, hitRadius = 10, 
 								src.pendingApproval.tool
 							]
 						}),
-						/* @__PURE__ */ jsx("button", {
+						src.pendingApproval.rejectOnly !== true && /* @__PURE__ */ jsx("button", {
 							onClick: () => resolvePendingApproval(threadView.agent, "approve"),
 							disabled: approvalState === "resolving",
 							style: {
