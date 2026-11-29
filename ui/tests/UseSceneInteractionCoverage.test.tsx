@@ -73,13 +73,19 @@ const SEND_ABORT_MS = 10_000
 const approvalTargets = new WeakMap<HostSessionApproval, unknown>()
 
 /** A pending approval as the host hands it out; `target` null is one the
- *  session sent no request identity for. */
-function pending(tool: string, requestId: string, target: { id: string; mid?: string; instance?: string } | null) {
+ *  session sent no request identity for. With `rejectOnly` it is a first-use
+ *  AWS card, marked as `useAgentSync` carries it; without, it has no
+ *  `rejectOnly` at all, as an older host hands it out. */
+function pending(
+  tool: string, requestId: string, target: { id: string; mid?: string; instance?: string } | null,
+  opts: { rejectOnly?: boolean } = {},
+) {
   const approval: HostSessionApproval = Object.freeze({
     sessionKey: 'a', tool, key: target ? JSON.stringify(target) : '\u0000' + requestId,
+    ...(opts.rejectOnly ? { rejectOnly: true } : {}),
   })
   if (target) approvalTargets.set(approval, target)
-  return { tool, approval }
+  return opts.rejectOnly ? { tool, approval, rejectOnly: true } : { tool, approval }
 }
 
 const host: HostSessions = {
@@ -1213,6 +1219,27 @@ describe('useSceneInteraction - pending approval bar', () => {
     fireEvent.click(screen.getByRole('button', { name: i18nT('hooks.useSceneInteraction.deny') }))
     await flush()
     expect(apiMocks.decideApproval).toHaveBeenCalledWith(TARGET, 'reject')
+  })
+
+  it('offers Deny alone on a first-use AWS card, whose account and role this strip cannot show', async () => {
+    renderScene({
+      sources: [source({ id: 'slot-a', pendingApproval: pending('aws_access', 'req-9', TARGET, { rejectOnly: true }) })],
+    })
+    await clickAt(100, 100)
+    expect(screen.getByText(/aws_access/)).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: i18nT('hooks.useSceneInteraction.approve') })).not.toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: i18nT('hooks.useSceneInteraction.deny') }))
+    await flush()
+    expect(apiMocks.decideApproval).toHaveBeenCalledWith(TARGET, 'reject')
+  })
+
+  it('keeps Approve for an approval with no rejectOnly, as an older host hands it out', async () => {
+    const card = pending('aws_access', 'req-9', TARGET)
+    expect('rejectOnly' in card.approval).toBe(false)
+    renderScene({ sources: [source({ id: 'slot-a', pendingApproval: card })] })
+    await clickAt(100, 100)
+    expect(screen.getByRole('button', { name: i18nT('hooks.useSceneInteraction.approve') })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: i18nT('hooks.useSceneInteraction.deny') })).toBeInTheDocument()
   })
 
   // A failed decide renders through ErrorNotice (role="alert"), keeps the
