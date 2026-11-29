@@ -31,6 +31,23 @@ describe('useAgentSync', () => {
     await waitFor(() => expect(stubRequests).toEqual(expect.arrayContaining(['/api/crons', '/api/spawn'])))
   })
 
+  it('carries a first-use AWS card as reject-only, and an approval with no rejectOnly as approvable', async () => {
+    stubRoutes.set('/api/crons', { jobs: [] })
+    stubRoutes.set('/api/spawn', { agents: [] })
+    const awsCard = Object.freeze({ sessionKey: 'chat-c', tool: 'aws_access', key: 'native|chat-c|r-2|m-2', rejectOnly: true })
+    const sessions: HostSession[] = [
+      { ...SESSIONS[0] },
+      { key: 'chat-c', title: 'Read the bucket', agentLabel: 'reviewer', running: true, messageCount: 1, lastMessage: '', waitingForInput: false, pendingApproval: awsCard, lastActive: 1 },
+    ]
+    const { result } = renderHook(() => useAgentSync(makeStubHost({ sessions })))
+    const [older, aws] = result.current.agents
+    // SESSIONS' approval is an older host's: it has no rejectOnly.
+    expect(older.pendingApproval?.rejectOnly).toBe(false)
+    expect(aws.pendingApproval?.rejectOnly).toBe(true)
+    expect(aws.pendingApproval?.approval).toBe(awsCard)
+    await waitFor(() => expect(stubRequests).toEqual(expect.arrayContaining(['/api/crons', '/api/spawn'])))
+  })
+
   it('adds up to three live crons and three running subagents, eight agents in all', async () => {
     stubRoutes.set('/api/crons', { jobs: [
       { id: 'c1', name: 'nightly', enabled: true, schedule: '0 2 * * *' },

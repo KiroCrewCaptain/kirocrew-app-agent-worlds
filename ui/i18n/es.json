@@ -51,7 +51,8 @@
   "pages": {
     "chatPage": {
       "delivery_unconfirmed": "Entrega sin confirmar: tu texto ha vuelto al cuadro de redacción; revisa la conversación antes de enviarlo de nuevo.",
-      "send_failed_with_error": "Error al enviar: {{error}}"
+      "send_failed_with_error": "Error al enviar: {{error}}",
+      "unknown_error": "error desconocido"
     },
     "scenes": {
       "config": {

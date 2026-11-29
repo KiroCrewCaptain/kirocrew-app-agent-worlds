@@ -46,6 +46,10 @@ declare module '@kirocrew/app-sdk' {
     readonly tool: string
     /** One string per request. */
     readonly key: string
+    /** A first-use AWS card, whose account and role only the chat's own card
+     *  shows: offer reject only, since `decide` sends no approve for it. Absent
+     *  on a host before kirodotdev/KiroCrew#44638, so test `=== true`. */
+    readonly rejectOnly?: boolean
   }
 
   export interface HostSession {
@@ -65,9 +69,10 @@ declare module '@kirocrew/app-sdk' {
     readonly reason?: string
   }
 
+  /** `reject-only`: an approve of a `rejectOnly` approval; nothing was sent. */
   export type HostSessionDecision =
     | { readonly outcome: 'decided' }
-    | { readonly outcome: 'settled' | 'gone'; readonly message: string }
+    | { readonly outcome: 'settled' | 'gone' | 'reject-only'; readonly message: string }
     | { readonly outcome: 'failed'; readonly message: string; readonly report?: unknown }
 
   export interface HostSessions {
@@ -97,5 +102,9 @@ declare module '@kirocrew/app-sdk/ui' {
     className?: string
     testId?: string
     report?: unknown
+    /** Draws a dismiss control that calls this. */
+    onDismiss?: () => void
+    /** Offers "Ask the agent", which opens a chat with the error attached. */
+    askAgent?: boolean
   }>
 }

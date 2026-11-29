@@ -15,8 +15,9 @@ export interface AgentSource {
   /** True when the session is waiting for user input */
   waitingForInput?: boolean
   /** Pending tool approval blocking the session, if any. `approval` is the
-   *  object the host handed out for it, which is what decides it. */
-  pendingApproval?: { tool: string; approval: HostSessionApproval } | null
+   *  object the host handed out for it, which is what decides it.
+   *  `rejectOnly`: a first-use AWS card, whose account and role only the chat's own card shows. */
+  pendingApproval?: { tool: string; approval: HostSessionApproval; rejectOnly?: boolean } | null
 }
 
 /** What `GET /api/crons` answers, as far as this page reads it. */
@@ -55,7 +56,10 @@ export function useAgentSync(host: HostSessions) {
     running: s.running, detail: s.messageCount + ' msgs',
     lastMessage: s.lastMessage,
     waitingForInput: s.waitingForInput,
-    pendingApproval: s.pendingApproval ? { tool: s.pendingApproval.tool, approval: s.pendingApproval } : null,
+    // Strict: an older host's approval has no `rejectOnly`, and keeps its Approve.
+    pendingApproval: s.pendingApproval
+      ? { tool: s.pendingApproval.tool, approval: s.pendingApproval, rejectOnly: s.pendingApproval.rejectOnly === true }
+      : null,
   })), [host.sessions])
 
   useEffect(() => {

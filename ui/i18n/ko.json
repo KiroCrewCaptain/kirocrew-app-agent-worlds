@@ -51,7 +51,8 @@
   "pages": {
     "chatPage": {
       "delivery_unconfirmed": "전송이 확인되지 않았습니다: 입력한 텍스트를 입력창에 되돌려 두었습니다. 다시 보내기 전에 대화 기록을 확인하세요.",
-      "send_failed_with_error": "전송 실패: {{error}}"
+      "send_failed_with_error": "전송 실패: {{error}}",
+      "unknown_error": "알 수 없는 오류"
     },
     "scenes": {
       "config": {

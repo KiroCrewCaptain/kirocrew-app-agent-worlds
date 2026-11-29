@@ -8,7 +8,8 @@ scenes under `website/src/pages/scenes/`, the scene hooks under
 `sceneCanvas`, `sceneStateCache`, `sceneText`), its store art under
 `website/public/app-assets/worlds/`, and the tests for all of them (KiroCrew
 `main` at `33979525d8`). The built-in's changes since are ported up to KiroCrew
-`main` `2e2503671f` (see [Synced with the wheel copy](#synced-with-the-wheel-copy)).
+`main` `2e2503671f`, and the later ones listed with them (see
+[Synced with the wheel copy](#synced-with-the-wheel-copy)).
 
 The page reaches Kiro Crew only through the App SDK. The one host seam it needed
 that no app had was added for it: `useHostSessions`, App Kit level 8
@@ -45,8 +46,10 @@ app's declared `permissions.api`.
 The `version` started equal to the built-in's (`1.0.0`) and only moves up:
 adoption matches it against Kiro Crew's pin of one commit here, and the pin
 moves the built-in's version with it. `1.0.1` is the first release; `1.0.2`
-carries the wheel copy's changes up to KiroCrew `main` `2e2503671f` and is the one
-the pin names.
+carries the wheel copy's changes up to KiroCrew `main` `2e2503671f`; `1.0.3`
+carries #42301 and #44435 after it (see
+[Synced with the wheel copy](#synced-with-the-wheel-copy)) and is the one the pin
+names.
 
 ## What changed, and why
 
@@ -83,12 +86,17 @@ pop-out address (`popoutRoute.test.ts`).
 ## Synced with the wheel copy
 
 Every change to the built-in since `33979525d8`, up to KiroCrew `main` `2e2503671f`
-(its manifest, page, pop-out, scenes, scene hooks, store art, strings and their tests):
+(its manifest, page, pop-out, scenes, scene hooks, store art, strings and their tests),
+then each later one this repository carries:
 
 | KiroCrew | Built-in change | Here |
 |---|---|---|
 | #37426 | the wheel copy's manifest declares `permissions.api` for the host paths its page calls | the port's basis: declared here from the start, and `tests/fixtures/builtin-app.json` is that manifest |
 | #37549 | the page stops reading the gateway from a hidden tab: the cron and subagent polls and the mini thread's 2-second refresh run only while the page is visible and tick once when it is shown again, and a cron or subagent read is skipped while the previous one is still out; the pop-out's session poll likewise | `ui/src/utils/pollWhileVisible.ts` (the built-in's `lib/pollWhileVisible.ts`), `ui/src/hooks/useAgentSync.ts`, `ui/src/hooks/useSceneInteraction.tsx`, `ui/tests/pollWhileVisible.test.ts`, `ui/tests/useAgentSync.poll.test.tsx`. The pop-out here reads the host's sessions, which needs no poll (What changed, above). |
 | #38097 | the collapse toggle of the page and the pop-out draws a lucide chevron instead of a triangle glyph | `ui/src/pages/WorldsPage.tsx`, `ui/src/pages/WorldsPopout.tsx`, the toggle cases |
+| #42301 | the New session sign says why a create failed instead of swallowing it: the refusal's own text, or the dashboard's "unknown error" when it has none, in an inline notice with a dismiss, offering the agent hand-off only while no thread popover (and so no unsent draft) is open. The same change has the built-in's create ask for the person's stored start approval mode | `ui/src/hooks/useSceneInteraction.tsx`, the New session sign cases in `ui/tests/UseSceneInteractionCoverage.test.tsx`, `pages.chatPage.unknown_error` in every `ui/i18n/<locale>.json`. The start mode is not carried: that change leaves an app's create on the default approval mode, and the host's `create()` takes no option for it. |
+| #44435 | a first-use AWS confirm card offers no approving choice on the scene's strip, only Deny: its account and role show only on the chat's own card | `ui/src/hooks/useAgentSync.ts` carries the host approval's `rejectOnly`, which kirodotdev/KiroCrew#44638 adds on the host side (its `decide` also sends no approve for one); `ui/src/hooks/useSceneInteraction.tsx` hides Approve when it is `true`; the cases in `ui/tests/UseSceneInteractionCoverage.test.tsx` and `ui/tests/useAgentSync.host.test.tsx`. An older host's approval has no `rejectOnly`, so its strip keeps Approve, as before. |
 
-No string the page shows changed in that range, in any language.
+No string the page shows changed up to `2e2503671f`, in any language. #42301 adds
+one, `pages.chatPage.unknown_error`, with the dashboard's own text in every
+language.

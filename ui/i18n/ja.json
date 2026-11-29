@@ -51,7 +51,8 @@
   "pages": {
     "chatPage": {
       "delivery_unconfirmed": "送信が確認できません：入力欄にテキストを戻しました。再送信する前に会話履歴を確認してください。",
-      "send_failed_with_error": "送信に失敗しました: {{error}}"
+      "send_failed_with_error": "送信に失敗しました: {{error}}",
+      "unknown_error": "不明なエラー"
     },
     "scenes": {
       "config": {

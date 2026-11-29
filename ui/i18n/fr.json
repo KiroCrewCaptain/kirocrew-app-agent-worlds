@@ -51,7 +51,8 @@
   "pages": {
     "chatPage": {
       "delivery_unconfirmed": "Envoi non confirmé: votre texte est de retour dans le champ de saisie ; vérifiez la conversation avant de renvoyer.",
-      "send_failed_with_error": "Échec de l'envoi : {{error}}"
+      "send_failed_with_error": "Échec de l'envoi : {{error}}",
+      "unknown_error": "erreur inconnue"
     },
     "scenes": {
       "config": {

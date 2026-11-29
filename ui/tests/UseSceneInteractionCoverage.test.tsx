@@ -73,13 +73,19 @@ const SEND_ABORT_MS = 10_000
 const approvalTargets = new WeakMap<HostSessionApproval, unknown>()
 
 /** A pending approval as the host hands it out; `target` null is one the
- *  session sent no request identity for. */
-function pending(tool: string, requestId: string, target: { id: string; mid?: string; instance?: string } | null) {
+ *  session sent no request identity for. With `rejectOnly` it is a first-use
+ *  AWS card, marked as `useAgentSync` carries it; without, it has no
+ *  `rejectOnly` at all, as an older host hands it out. */
+function pending(
+  tool: string, requestId: string, target: { id: string; mid?: string; instance?: string } | null,
+  opts: { rejectOnly?: boolean } = {},
+) {
   const approval: HostSessionApproval = Object.freeze({
     sessionKey: 'a', tool, key: target ? JSON.stringify(target) : '\u0000' + requestId,
+    ...(opts.rejectOnly ? { rejectOnly: true } : {}),
   })
   if (target) approvalTargets.set(approval, target)
-  return { tool, approval }
+  return opts.rejectOnly ? { tool, approval, rejectOnly: true } : { tool, approval }
 }
 
 const host: HostSessions = {
@@ -1215,6 +1221,27 @@ describe('useSceneInteraction - pending approval bar', () => {
     expect(apiMocks.decideApproval).toHaveBeenCalledWith(TARGET, 'reject')
   })
 
+  it('offers Deny alone on a first-use AWS card, whose account and role this strip cannot show', async () => {
+    renderScene({
+      sources: [source({ id: 'slot-a', pendingApproval: pending('aws_access', 'req-9', TARGET, { rejectOnly: true }) })],
+    })
+    await clickAt(100, 100)
+    expect(screen.getByText(/aws_access/)).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: i18nT('hooks.useSceneInteraction.approve') })).not.toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: i18nT('hooks.useSceneInteraction.deny') }))
+    await flush()
+    expect(apiMocks.decideApproval).toHaveBeenCalledWith(TARGET, 'reject')
+  })
+
+  it('keeps Approve for an approval with no rejectOnly, as an older host hands it out', async () => {
+    const card = pending('aws_access', 'req-9', TARGET)
+    expect('rejectOnly' in card.approval).toBe(false)
+    renderScene({ sources: [source({ id: 'slot-a', pendingApproval: card })] })
+    await clickAt(100, 100)
+    expect(screen.getByRole('button', { name: i18nT('hooks.useSceneInteraction.approve') })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: i18nT('hooks.useSceneInteraction.deny') })).toBeInTheDocument()
+  })
+
   // A failed decide renders through ErrorNotice (role="alert"), keeps the
   // caught error so the notice says which failure it was, and offers no agent
   // hand-off: the composer below may hold an unsent draft.
@@ -1378,6 +1405,47 @@ describe('useSceneInteraction - New session sign', () => {
     fireEvent.click(screen.getByRole('button', { name: signName }))
     await flush()
     expect(screen.getByRole('button', { name: signName })).not.toBeDisabled()
+    // The refusal is said, not swallowed: nothing joined the scene.
+    expect(screen.getByTestId('scene-create-error')).toHaveTextContent('no room')
+    // With no thread popover open there is no draft to lose, so the hand-off is offered.
+    expect(screen.getByTestId('scene-create-error')).toHaveAttribute('data-ask-agent', 'yes')
+  })
+
+  it('says the unknown-error text for a refusal with no message, and clears on dismiss and on the next press', async () => {
+    apiMocks.createChatSlot.mockRejectedValueOnce({})
+    renderScene({ sources: [] })
+    const sign = screen.getByRole('button', { name: signName })
+    fireEvent.click(sign)
+    await flush()
+    expect(screen.getByTestId('scene-create-error')).toHaveTextContent(i18nT('pages.chatPage.unknown_error'))
+
+    fireEvent.click(screen.getByRole('button', { name: 'Dismiss' }))
+    expect(screen.queryByTestId('scene-create-error')).not.toBeInTheDocument()
+
+    apiMocks.createChatSlot.mockRejectedValueOnce(new Error('no room'))
+    fireEvent.click(sign)
+    await flush()
+    expect(screen.getByTestId('scene-create-error')).toHaveTextContent('no room')
+
+    // A new press withdraws the old refusal at once; a create that works says nothing.
+    fireEvent.click(sign)
+    expect(screen.queryByTestId('scene-create-error')).not.toBeInTheDocument()
+    await flush()
+    expect(apiMocks.createChatSlot).toHaveBeenCalledTimes(3)
+    expect(screen.queryByTestId('scene-create-error')).not.toBeInTheDocument()
+  })
+
+  it('withdraws the agent hand-off while a thread popover is open, so its draft is not lost', async () => {
+    apiMocks.createChatSlot.mockRejectedValue(new Error('no room'))
+    renderScene({ sources: [source({ id: 'slot-a' })] })
+    fireEvent.click(screen.getByRole('button', { name: signName }))
+    await flush()
+    expect(screen.getByTestId('scene-create-error')).toHaveAttribute('data-ask-agent', 'yes')
+
+    await clickAt(100, 100)
+    expect(screen.getByRole('dialog')).toBeInTheDocument()
+    expect(screen.getByTestId('scene-create-error')).toHaveTextContent('no room')
+    expect(screen.getByTestId('scene-create-error')).not.toHaveAttribute('data-ask-agent')
   })
 
   it('is disabled with an occupancy hint once the world is full', () => {

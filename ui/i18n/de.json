@@ -51,7 +51,8 @@
   "pages": {
     "chatPage": {
       "delivery_unconfirmed": "Zustellung nicht bestätigt: dein Text steht wieder im Eingabefeld; prüfe den Verlauf, bevor du erneut sendest.",
-      "send_failed_with_error": "Senden fehlgeschlagen: {{error}}"
+      "send_failed_with_error": "Senden fehlgeschlagen: {{error}}",
+      "unknown_error": "unbekannter Fehler"
     },
     "scenes": {
       "config": {
