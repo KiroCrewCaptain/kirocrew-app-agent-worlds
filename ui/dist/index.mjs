@@ -88,7 +88,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "ডেলিভারি নিশ্চিত হয়নি: আপনার লেখা ইনপুট বাক্সে ফিরিয়ে দেওয়া হয়েছে; আবার পাঠানোর আগে কথোপকথনটি দেখে নিন।",
-				"send_failed_with_error": "পাঠানো যায়নি: {{error}}"
+				"send_failed_with_error": "পাঠানো যায়নি: {{error}}",
+				"unknown_error": "অজানা ত্রুটি"
 			},
 			"scenes": {
 				"config": {
@@ -236,7 +237,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "Zustellung nicht bestätigt: dein Text steht wieder im Eingabefeld; prüfe den Verlauf, bevor du erneut sendest.",
-				"send_failed_with_error": "Senden fehlgeschlagen: {{error}}"
+				"send_failed_with_error": "Senden fehlgeschlagen: {{error}}",
+				"unknown_error": "unbekannter Fehler"
 			},
 			"scenes": {
 				"config": {
@@ -384,7 +386,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "Delivery not confirmed: your text is back in the composer; check the conversation above before sending it again.",
-				"send_failed_with_error": "Send failed: {{error}}"
+				"send_failed_with_error": "Send failed: {{error}}",
+				"unknown_error": "unknown error"
 			},
 			"scenes": {
 				"config": {
@@ -532,7 +535,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "Entrega sin confirmar: tu texto ha vuelto al cuadro de redacción; revisa la conversación antes de enviarlo de nuevo.",
-				"send_failed_with_error": "Error al enviar: {{error}}"
+				"send_failed_with_error": "Error al enviar: {{error}}",
+				"unknown_error": "error desconocido"
 			},
 			"scenes": {
 				"config": {
@@ -683,7 +687,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "Envoi non confirmé: votre texte est de retour dans le champ de saisie ; vérifiez la conversation avant de renvoyer.",
-				"send_failed_with_error": "Échec de l'envoi : {{error}}"
+				"send_failed_with_error": "Échec de l'envoi : {{error}}",
+				"unknown_error": "erreur inconnue"
 			},
 			"scenes": {
 				"config": {
@@ -834,7 +839,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "डिलीवरी की पुष्टि नहीं हुई: तुम्हारा टेक्स्ट इनपुट बॉक्स में वापस आ गया है; दोबारा भेजने से पहले बातचीत देखो।",
-				"send_failed_with_error": "भेजना विफल: {{error}}"
+				"send_failed_with_error": "भेजना विफल: {{error}}",
+				"unknown_error": "अज्ञात त्रुटि"
 			},
 			"scenes": {
 				"config": {
@@ -982,7 +988,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "Consegna non confermata: il testo è tornato nel campo di scrittura; controlla la conversazione prima di inviarlo di nuovo.",
-				"send_failed_with_error": "Invio non riuscito: {{error}}"
+				"send_failed_with_error": "Invio non riuscito: {{error}}",
+				"unknown_error": "errore sconosciuto"
 			},
 			"scenes": {
 				"config": {
@@ -1133,7 +1140,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "送信が確認できません：入力欄にテキストを戻しました。再送信する前に会話履歴を確認してください。",
-				"send_failed_with_error": "送信に失敗しました: {{error}}"
+				"send_failed_with_error": "送信に失敗しました: {{error}}",
+				"unknown_error": "不明なエラー"
 			},
 			"scenes": {
 				"config": {
@@ -1278,7 +1286,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "전송이 확인되지 않았습니다: 입력한 텍스트를 입력창에 되돌려 두었습니다. 다시 보내기 전에 대화 기록을 확인하세요.",
-				"send_failed_with_error": "전송 실패: {{error}}"
+				"send_failed_with_error": "전송 실패: {{error}}",
+				"unknown_error": "알 수 없는 오류"
 			},
 			"scenes": {
 				"config": {
@@ -1423,7 +1432,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "Entrega não confirmada: seu texto voltou para a caixa de composição; verifique a conversa antes de enviar novamente.",
-				"send_failed_with_error": "Falha ao enviar: {{error}}"
+				"send_failed_with_error": "Falha ao enviar: {{error}}",
+				"unknown_error": "erro desconhecido"
 			},
 			"scenes": {
 				"config": {
@@ -1574,7 +1584,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "Доставка не подтверждена: ваш текст возвращён в поле ввода; проверьте переписку, прежде чем отправлять снова.",
-				"send_failed_with_error": "Не удалось отправить: {{error}}"
+				"send_failed_with_error": "Не удалось отправить: {{error}}",
+				"unknown_error": "неизвестная ошибка"
 			},
 			"scenes": {
 				"config": {
@@ -1728,7 +1739,8 @@ var CATALOGS = {
 		pages: {
 			"chatPage": {
 				"delivery_unconfirmed": "尚未确认送达：你的文字已放回输入框；再次发送前请先查看对话记录。",
-				"send_failed_with_error": "发送失败：{{error}}"
+				"send_failed_with_error": "发送失败：{{error}}",
+				"unknown_error": "未知错误"
 			},
 			"scenes": {
 				"config": {
@@ -2920,11 +2932,15 @@ function useSceneInteraction(canvasRef, agentsRef, W, H, theme, hitRadius = 10, 
 	}, []);
 	const tooltipSource = tooltip ? sourceFor(tooltip.agent) : void 0;
 	const [creating, setCreating] = useState(false);
+	const [createError, setCreateError] = useState("");
 	const createSession = useCallback(async () => {
 		setCreating(true);
+		setCreateError("");
 		try {
 			await hostRef.current?.create();
-		} catch {}
+		} catch (err) {
+			setCreateError(err instanceof Error && err.message || i18nT("pages.chatPage.unknown_error"));
+		}
 		setCreating(false);
 	}, []);
 	const worldFull = (sourcesRef.current?.length ?? 0) >= 8;
@@ -2949,6 +2965,25 @@ function useSceneInteraction(canvasRef, agentsRef, W, H, theme, hitRadius = 10, 
 			fontFamily: "var(--font-body, inherit)"
 		},
 		children: creating ? i18nT("hooks.useSceneInteraction.summoning") : i18nT("hooks.useSceneInteraction.new_session")
+	}) : null;
+	const spawnErrorEl = sources && createError ? /* @__PURE__ */ jsx("div", {
+		style: {
+			position: "absolute",
+			right: 10,
+			bottom: 40,
+			zIndex: 8,
+			maxWidth: 280,
+			background: "rgba(10,10,20,0.85)",
+			borderRadius: 6
+		},
+		children: /* @__PURE__ */ jsx(ErrorNotice, {
+			variant: "inline",
+			message: createError,
+			onDismiss: () => setCreateError(""),
+			askAgent: !threadView,
+			className: "mc-aw-notice mc-aw-boxed mc-aw-red",
+			testId: "scene-create-error"
+		})
 	}) : null;
 	const tooltipEl = tooltip && !threadView ? /* @__PURE__ */ jsxs("div", {
 		style: {
@@ -3353,7 +3388,8 @@ function useSceneInteraction(canvasRef, agentsRef, W, H, theme, hitRadius = 10, 
 		tooltipEl: /* @__PURE__ */ jsxs(Fragment, { children: [
 			tooltipEl,
 			threadViewEl,
-			spawnEl
+			spawnEl,
+			spawnErrorEl
 		] })
 	};
 }
@@ -10122,6 +10158,7 @@ var AW_CSS = `
 .mc-aw-overlay-btn { background-color:rgb(0 0 0 / 0.55); transition:color .15s, background-color .15s; }
 .mc-aw-overlay-btn:hover { background-color:rgb(0 0 0 / 0.75); }
 .mc-aw-notice { padding:0 0.5rem 0.375rem; }
+.mc-aw-notice.mc-aw-boxed { padding:0.375rem 0.5rem; }
 .mc-aw-notice.mc-aw-danger, .mc-aw-notice.mc-aw-danger * { color:var(--danger) !important; }
 .mc-aw-notice.mc-aw-red, .mc-aw-notice.mc-aw-red * { color:#f88 !important; }
 .mc-aw-warn { display:flex; align-items:flex-start; gap:0.375rem; padding:0 0.5rem 0.375rem; font-size:12px; }
