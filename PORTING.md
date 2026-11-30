@@ -100,3 +100,12 @@ then each later one this repository carries:
 No string the page shows changed up to `2e2503671f`, in any language. #42301 adds
 one, `pages.chatPage.unknown_error`, with the dashboard's own text in every
 language.
+
+## Scenes that land here first
+
+A scene proposed for the built-in after the port lands in this repository first,
+and the KiroCrew pull request names the commit here.
+
+| KiroCrew | Scene | Here |
+|---|---|---|
+| #25858 | Hà Nội: Hoàn Kiếm Lake and the Old Quarter at night | `ui/src/pages/scenes/HanoiScene.tsx` (the pull request's `website/src/pages/scenes/HanoiScene.tsx`, line for line), its entry in `ui/src/pages/scenes/config.tsx` and `components.ts`, the `pages.scenes.config.hanoi_*` and `pages.scenes.hanoiScene` strings in every `ui/i18n/<locale>.json`, `ui/tests/HanoiScene.coverage.test.tsx` and its cases in `Scenes.test.tsx`, `WorldsPage.test.tsx` and `WorldsPopout.test.tsx` |
