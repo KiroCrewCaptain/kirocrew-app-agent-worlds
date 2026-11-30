@@ -79,7 +79,9 @@
         "friendly_hauntings_only": "solo apariciones amistosas",
         "kiro_ghost_haunt_animation": "Animación del fantasma de Kiro rondando",
         "kiro_ghost_haunt_text_overlay": "Superposición de texto del fantasma de Kiro",
-        "kiro_haunt": "Ronda de Kiro"
+        "kiro_haunt": "Ronda de Kiro",
+        "tooltip_active": "Rondando el código",
+        "tooltip_idle": "Atravesando paredes"
       },
       "hanoiScene": {
         "at_the_cafe": "{{n}}/{{total}} en el café",
@@ -108,7 +110,9 @@
       "missionControl": {
         "missionControlScene": {
           "lv_level_title": "Nv.{{level}} {{title}}",
-          "mission_control_scene": "Escena de control de misión"
+          "mission_control_scene": "Escena de control de misión",
+          "tooltip_active": "Vibe coding",
+          "tooltip_idle": "Doomscrolling en TikTok"
         }
       },
       "neuralConstellationScene": {
@@ -116,31 +120,79 @@
         "idle": "inactivo",
         "neural_constellation_animation": "Animación de la constelación neuronal",
         "neural_constellation_text_overlay": "Superposición de texto de la constelación neuronal",
-        "neural_network": "Red neuronal"
+        "neural_network": "Red neuronal",
+        "tooltip_active": "Procesando rutas neuronales",
+        "tooltip_idle": "Esperando señal"
       },
       "officeScene": {
+        "a_b_test_done": "Test A/B listo",
         "active": "Activo",
+        "adding_to_lib": "¡A la biblioteca!",
         "agent_office": "Oficina de agentes",
+        "always": "¡Siempre!",
+        "ch_5_has_a_bug": "Bug en el cap. 5",
+        "coffee_break": "¿Café?",
+        "deploy_ready": "¿Listo el deploy?",
         "done": "Hecho",
         "headquarters": "cuartel general",
+        "ingested": "¡Ingerido!",
+        "latency_up": "Sube la latencia…",
+        "lgtm": "¡LGTM!",
+        "metadata_sync": "¿Sync de metadatos?",
+        "narrating_fix": "¡Narrando el fix!",
+        "new_audiobook": "¿Audiolibro nuevo?",
         "no_tasks": "Sin tareas",
         "office_scene": "Escena de oficina",
         "office_scene_labels": "Etiquetas de la escena de oficina",
-        "to_do": "Por hacer"
+        "plus_12_listens": "¡+12 % de escuchas!",
+        "review_the_pr": "¿Revisas el PR?",
+        "scaling_now": "¡Escalando ya!",
+        "ship_it": "¡Lánzalo!",
+        "to_do": "Por hacer",
+        "tooltip_active": "Dándole a los PR",
+        "tooltip_idle": "Esperando aprobación del CR"
       },
       "pandaOfficeScene": {
+        "after_deploy": "¡Después del deploy!",
+        "always": "¡Siempre!",
+        "aztec_timeout": "Timeout de Aztec",
+        "bamboo_break": "¿Pausa de bambú?",
+        "checking_aao": "Revisando AAO",
+        "chess_later": "¿Ajedrez luego?",
+        "cr_approved": "¡CR aprobado!",
+        "deploy_ready": "¿Listo el deploy?",
+        "latency_up": "Sube la latencia…",
+        "lgtm": "¡LGTM!",
         "panda_den": "🐼 Guarida de pandas",
         "panda_office_scene": "Escena de la oficina de pandas",
-        "panda_office_scene_labels": "Etiquetas de la escena de la oficina de pandas"
+        "panda_office_scene_labels": "Etiquetas de la escena de la oficina de pandas",
+        "pull_ups": "¿Dominadas?",
+        "pull_ups_sign": "dominadas",
+        "refreshing": "¡Renovando!",
+        "review_the_pr": "¿Revisas el PR?",
+        "scaling_now": "¡Escalando ya!",
+        "ship_it": "¡Lánzalo! 🐼",
+        "token_expired": "¿Token caducado?"
       },
       "underwaterLabScene": {
+        "all_clear": "Todo despejado",
+        "data_recv": "Datos recibidos",
         "deep_sea_lab": "Laboratorio de las profundidades",
+        "depth_200m": "Profundidad: 200 m",
         "research_station": "estación de investigación",
+        "scanning": "Escaneando…",
+        "signal_ok": "Señal OK",
+        "sync_done": "Sync hecho",
+        "tooltip_active": "Explorando las profundidades",
+        "tooltip_idle": "Subiendo a respirar",
         "underwater_lab_scene": "Escena del laboratorio submarino",
-        "underwater_lab_scene_labels": "Etiquetas de la escena del laboratorio submarino"
+        "underwater_lab_scene_labels": "Etiquetas de la escena del laboratorio submarino",
+        "vacant": "libre"
       },
       "wateringHoleScene": {
         "on_the_savanna": "{{n}}/{{total}} en la sabana",
+        "tooltip_active": "En movimiento",
+        "tooltip_idle": "Descansando",
         "watering_hole": "Abrevadero",
         "watering_hole_scene": "Escena del abrevadero",
         "watering_hole_scene_labels": "Etiquetas de la escena del abrevadero"
@@ -151,6 +203,8 @@
         "empty": "vacío",
         "i_see": "¡Ya veo!",
         "resting": "descansando",
+        "tooltip_active": "Lanzando hechizos",
+        "tooltip_idle": "Estudiando el grimorio",
         "wizard_tower_scene": "Escena de la torre del mago",
         "wizard_tower_spell_text": "Texto del hechizo de la torre del mago"
       }

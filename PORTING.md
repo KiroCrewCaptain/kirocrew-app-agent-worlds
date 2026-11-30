@@ -109,3 +109,13 @@ and the KiroCrew pull request names the commit here.
 | KiroCrew | Scene | Here |
 |---|---|---|
 | #25858 | Hà Nội: Hoàn Kiếm Lake and the Old Quarter at night | `ui/src/pages/scenes/HanoiScene.tsx` (the pull request's `website/src/pages/scenes/HanoiScene.tsx`, line for line), its entry in `ui/src/pages/scenes/config.tsx` and `components.ts`, the `pages.scenes.config.hanoi_*` and `pages.scenes.hanoiScene` strings in every `ui/i18n/<locale>.json`, `ui/tests/HanoiScene.coverage.test.tsx` and its cases in `Scenes.test.tsx`, `WorldsPage.test.tsx` and `WorldsPopout.test.tsx` |
+
+## Fixes that land here first
+
+A fix proposed for the built-in that could no longer land in Kiro Crew once the
+core copy was deleted (kirodotdev/KiroCrew#44649) lands here instead, and the
+KiroCrew pull request is the record of its review.
+
+| KiroCrew | Fix | Here |
+|---|---|---|
+| #38140 (closed; fixes kirodotdev/KiroCrew#32415) | the text drawn inside the scenes follows the dashboard language: the hover card's status line in every scene, the Office and Panda Den speech bubbles and desk labels, the Panda Den whiteboard, the Deep Lab sonar readouts and empty-dome label | the eight scene files under `ui/src/pages/scenes/` (each theme a pair of getters, chat lines and sonar pings as keys resolved where the scene picks them), the new `pages.scenes.*` strings in every `ui/i18n/<locale>.json`, the language cases in `ui/tests/PandaOfficeSceneCoverage.test.tsx` and `ui/tests/Scenes.test.tsx` |

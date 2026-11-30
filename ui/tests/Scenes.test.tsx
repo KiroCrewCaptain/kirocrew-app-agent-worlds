@@ -7,6 +7,21 @@ import WizardTowerScene from '../src/pages/scenes/WizardTowerScene'
 import UnderwaterLabScene from '../src/pages/scenes/UnderwaterLabScene'
 import HanoiScene from '../src/pages/scenes/HanoiScene'
 import type { AgentSource } from '../src/hooks/useAgentSync'
+import type { SceneTooltipTheme } from '../src/hooks/useSceneInteraction'
+import { stubLocale } from './stubs/app-sdk'
+
+// Records the hover-card theme each scene hands to its interaction hook.
+const seenThemes = vi.hoisted(() => [] as SceneTooltipTheme[])
+vi.mock('../src/hooks/useSceneInteraction', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('../src/hooks/useSceneInteraction')>()
+  return {
+    ...actual,
+    useSceneInteraction: (...args: Parameters<typeof actual.useSceneInteraction>) => {
+      seenThemes.push(args[4])
+      return actual.useSceneInteraction(...args)
+    },
+  }
+})
 
 // Canvas 2D context mock - jsdom doesn't implement it.
 // Use a Proxy so any method call returns a no-op fn and any property access returns a sensible default.
@@ -112,6 +127,15 @@ describe('WizardTowerScene', () => {
   it('renders when visible=false (kept mounted)', () => {
     const { container } = renderScene(<WizardTowerScene agents={[]} visible={false} />)
     expect(container.querySelector('canvas')).toBeInTheDocument()
+  })
+
+  it('flavours the hover card in the active language', () => {
+    seenThemes.length = 0
+    renderScene(<WizardTowerScene agents={[]} />)
+    const theme = seenThemes[seenThemes.length - 1]
+    expect([theme.active, theme.idle]).toEqual(['Casting spells', 'Studying grimoire'])
+    stubLocale('de')
+    expect([theme.active, theme.idle]).toEqual(['Wirkt Zauber', 'Studiert das Grimoire'])
   })
 
   it('canvas has pixelated image rendering style', () => {

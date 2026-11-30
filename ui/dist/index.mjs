@@ -116,7 +116,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "শুধু বন্ধুত্বপূর্ণ ভূতুড়েপনা",
 					"kiro_ghost_haunt_animation": "Kiro ভূতের ভুতুড়ে অ্যানিমেশন",
 					"kiro_ghost_haunt_text_overlay": "Kiro ভূতের ভুতুড়ে টেক্সট ওভারলে",
-					"kiro_haunt": "Kiro ভূতুড়ে ডেরা"
+					"kiro_haunt": "Kiro ভূতুড়ে ডেরা",
+					"tooltip_active": "কোডবেসে ঘুরে বেড়াচ্ছে",
+					"tooltip_idle": "দেয়াল ভেদ করে ভেসে যাচ্ছে"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} ক্যাফেতে",
@@ -144,38 +146,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "লেভেল {{level}} {{title}}",
-					"mission_control_scene": "মিশন কন্ট্রোল দৃশ্য"
+					"mission_control_scene": "মিশন কন্ট্রোল দৃশ্য",
+					"tooltip_active": "ভাইব কোডিং",
+					"tooltip_idle": "TikTok স্ক্রল করছে"
 				} },
 				"neuralConstellationScene": {
 					"active": "সক্রিয়",
 					"idle": "নিষ্ক্রিয়",
 					"neural_constellation_animation": "নিউরাল কনস্টেলেশন অ্যানিমেশন",
 					"neural_constellation_text_overlay": "নিউরাল কনস্টেলেশন টেক্সট ওভারলে",
-					"neural_network": "নিউরাল নেটওয়ার্ক"
+					"neural_network": "নিউরাল নেটওয়ার্ক",
+					"tooltip_active": "নিউরাল পথ প্রসেস করছে",
+					"tooltip_idle": "সিগন্যালের অপেক্ষায়"
 				},
 				"officeScene": {
+					"a_b_test_done": "A/B টেস্ট শেষ",
 					"active": "সক্রিয়",
+					"adding_to_lib": "লাইব্রেরিতে যোগ করছি!",
 					"agent_office": "এজেন্ট অফিস",
+					"always": "সবসময়!",
+					"ch_5_has_a_bug": "অধ্যায় 5-এ বাগ",
+					"coffee_break": "কফি ব্রেক?",
+					"deploy_ready": "ডিপ্লয় রেডি?",
 					"done": "সম্পন্ন",
 					"headquarters": "সদর দপ্তর",
+					"ingested": "নেওয়া হয়েছে!",
+					"latency_up": "লেটেন্সি বাড়ছে…",
+					"lgtm": "LGTM!",
+					"metadata_sync": "মেটাডেটা সিঙ্ক?",
+					"narrating_fix": "ফিক্স বর্ণনা করছি!",
+					"new_audiobook": "নতুন অডিওবুক?",
 					"no_tasks": "কোনো টাস্ক নেই",
 					"office_scene": "অফিস দৃশ্য",
 					"office_scene_labels": "অফিস দৃশ্যের লেবেল",
-					"to_do": "করতে হবে"
+					"plus_12_listens": "+12% শোনা!",
+					"review_the_pr": "PR দেখবে?",
+					"scaling_now": "এখনই স্কেল করছি!",
+					"ship_it": "ছেড়ে দাও!",
+					"to_do": "করতে হবে",
+					"tooltip_active": "PR নিয়ে খাটছে",
+					"tooltip_idle": "CR অনুমোদনের অপেক্ষায়"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "ডিপ্লয়ের পরে!",
+					"always": "সবসময়!",
+					"aztec_timeout": "Aztec টাইমআউট",
+					"bamboo_break": "বাঁশ ব্রেক?",
+					"checking_aao": "AAO দেখছি",
+					"chess_later": "পরে দাবা?",
+					"cr_approved": "CR অনুমোদিত!",
+					"deploy_ready": "ডিপ্লয় রেডি?",
+					"latency_up": "লেটেন্সি বাড়ছে…",
+					"lgtm": "LGTM!",
 					"panda_den": "🐼 পান্ডার ডেরা",
 					"panda_office_scene": "পান্ডা অফিস দৃশ্য",
-					"panda_office_scene_labels": "পান্ডা অফিস দৃশ্যের লেবেল"
+					"panda_office_scene_labels": "পান্ডা অফিস দৃশ্যের লেবেল",
+					"pull_ups": "পুল-আপ?",
+					"pull_ups_sign": "পুল-আপ",
+					"refreshing": "রিফ্রেশ করছি!",
+					"review_the_pr": "PR দেখবে?",
+					"scaling_now": "এখনই স্কেল করছি!",
+					"ship_it": "ছেড়ে দাও! 🐼",
+					"token_expired": "টোকেন মেয়াদ শেষ?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "সব ঠিক",
+					"data_recv": "ডেটা পেয়েছি",
 					"deep_sea_lab": "গভীর সমুদ্র ল্যাব",
+					"depth_200m": "গভীরতা: 200 মি",
 					"research_station": "গবেষণা কেন্দ্র",
+					"scanning": "স্ক্যান করছে…",
+					"signal_ok": "সিগন্যাল OK",
+					"sync_done": "সিঙ্ক শেষ",
+					"tooltip_active": "গভীরে অভিযান চালাচ্ছে",
+					"tooltip_idle": "শ্বাস নিতে উপরে উঠছে",
 					"underwater_lab_scene": "পানির নিচের ল্যাব দৃশ্য",
-					"underwater_lab_scene_labels": "পানির নিচের ল্যাব দৃশ্যের লেবেল"
+					"underwater_lab_scene_labels": "পানির নিচের ল্যাব দৃশ্যের লেবেল",
+					"vacant": "খালি"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "সাভানায় {{n}}/{{total}}",
+					"tooltip_active": "চলছে",
+					"tooltip_idle": "বিশ্রাম নিচ্ছে",
 					"watering_hole": "জলাশয়",
 					"watering_hole_scene": "জলাশয় দৃশ্য",
 					"watering_hole_scene_labels": "জলাশয় দৃশ্যের লেবেল"
@@ -186,6 +238,8 @@ var CATALOGS = {
 					"empty": "খালি",
 					"i_see": "বুঝলাম!",
 					"resting": "বিশ্রামে",
+					"tooltip_active": "মন্ত্র পড়ছে",
+					"tooltip_idle": "জাদুর বই পড়ছে",
 					"wizard_tower_scene": "জাদুকরের টাওয়ার দৃশ্য",
 					"wizard_tower_spell_text": "জাদুকরের টাওয়ারের মন্ত্র টেক্সট"
 				}
@@ -291,7 +345,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "nur freundliches Spuken",
 					"kiro_ghost_haunt_animation": "Animation des Kiro-Geisterspuks",
 					"kiro_ghost_haunt_text_overlay": "Text-Overlay des Kiro-Geisterspuks",
-					"kiro_haunt": "Kiro-Spuk"
+					"kiro_haunt": "Kiro-Spuk",
+					"tooltip_active": "Spukt im Code herum",
+					"tooltip_idle": "Schwebt durch Wände"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} im Café",
@@ -319,38 +375,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "Lv.{{level}} {{title}}",
-					"mission_control_scene": "Kontrollzentrum-Szene"
+					"mission_control_scene": "Kontrollzentrum-Szene",
+					"tooltip_active": "Vibe-Coding",
+					"tooltip_idle": "Scrollt durch TikTok"
 				} },
 				"neuralConstellationScene": {
 					"active": "aktiv",
 					"idle": "inaktiv",
 					"neural_constellation_animation": "Animation der neuronalen Konstellation",
 					"neural_constellation_text_overlay": "Text-Overlay der neuronalen Konstellation",
-					"neural_network": "Neuronales Netz"
+					"neural_network": "Neuronales Netz",
+					"tooltip_active": "Verarbeitet neuronale Pfade",
+					"tooltip_idle": "Wartet auf Signal"
 				},
 				"officeScene": {
+					"a_b_test_done": "A/B-Test fertig",
 					"active": "Aktiv",
+					"adding_to_lib": "Kommt in die Bibliothek!",
 					"agent_office": "Agentenbüro",
+					"always": "Immer!",
+					"ch_5_has_a_bug": "Kap. 5 hat einen Bug",
+					"coffee_break": "Kaffeepause?",
+					"deploy_ready": "Deploy bereit?",
 					"done": "Fertig",
 					"headquarters": "Hauptquartier",
+					"ingested": "Eingelesen!",
+					"latency_up": "Latenz steigt…",
+					"lgtm": "LGTM!",
+					"metadata_sync": "Metadaten-Sync?",
+					"narrating_fix": "Fix wird eingesprochen!",
+					"new_audiobook": "Neues Hörbuch?",
 					"no_tasks": "Keine Aufgaben",
 					"office_scene": "Büroszene",
 					"office_scene_labels": "Beschriftungen der Büroszene",
-					"to_do": "Zu erledigen"
+					"plus_12_listens": "+12 % Hörer!",
+					"review_the_pr": "PR anschauen?",
+					"scaling_now": "Skaliere gerade!",
+					"ship_it": "Raus damit!",
+					"to_do": "Zu erledigen",
+					"tooltip_active": "Schuftet an PRs",
+					"tooltip_idle": "Wartet auf CR-Freigabe"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "Nach dem Deploy!",
+					"always": "Immer!",
+					"aztec_timeout": "Aztec-Timeout",
+					"bamboo_break": "Bambuspause?",
+					"checking_aao": "Prüfe AAO",
+					"chess_later": "Später Schach?",
+					"cr_approved": "CR freigegeben!",
+					"deploy_ready": "Deploy bereit?",
+					"latency_up": "Latenz steigt…",
+					"lgtm": "LGTM!",
 					"panda_den": "🐼 Panda-Höhle",
 					"panda_office_scene": "Panda-Büroszene",
-					"panda_office_scene_labels": "Beschriftungen der Panda-Büroszene"
+					"panda_office_scene_labels": "Beschriftungen der Panda-Büroszene",
+					"pull_ups": "Klimmzüge?",
+					"pull_ups_sign": "Klimmzüge",
+					"refreshing": "Wird erneuert!",
+					"review_the_pr": "PR anschauen?",
+					"scaling_now": "Skaliere gerade!",
+					"ship_it": "Raus damit! 🐼",
+					"token_expired": "Token abgelaufen?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "Alles klar",
+					"data_recv": "Daten empfangen",
 					"deep_sea_lab": "Tiefseelabor",
+					"depth_200m": "Tiefe: 200 m",
 					"research_station": "Forschungsstation",
+					"scanning": "Scanne…",
+					"signal_ok": "Signal OK",
+					"sync_done": "Sync fertig",
+					"tooltip_active": "Erkundet die Tiefe",
+					"tooltip_idle": "Taucht zum Luftholen auf",
 					"underwater_lab_scene": "Unterwasserlabor-Szene",
-					"underwater_lab_scene_labels": "Beschriftungen der Unterwasserlabor-Szene"
+					"underwater_lab_scene_labels": "Beschriftungen der Unterwasserlabor-Szene",
+					"vacant": "frei"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "{{n}}/{{total}} in der Savanne",
+					"tooltip_active": "Unterwegs",
+					"tooltip_idle": "Ruht sich aus",
 					"watering_hole": "Wasserloch",
 					"watering_hole_scene": "Wasserloch-Szene",
 					"watering_hole_scene_labels": "Beschriftungen der Wasserloch-Szene"
@@ -361,6 +467,8 @@ var CATALOGS = {
 					"empty": "leer",
 					"i_see": "Aha!",
 					"resting": "ruht",
+					"tooltip_active": "Wirkt Zauber",
+					"tooltip_idle": "Studiert das Grimoire",
 					"wizard_tower_scene": "Zauberturm-Szene",
 					"wizard_tower_spell_text": "Zauberspruchtext des Zauberturms"
 				}
@@ -466,7 +574,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "friendly hauntings only",
 					"kiro_ghost_haunt_animation": "Kiro ghost haunt animation",
 					"kiro_ghost_haunt_text_overlay": "Kiro ghost haunt text overlay",
-					"kiro_haunt": "Kiro Haunt"
+					"kiro_haunt": "Kiro Haunt",
+					"tooltip_active": "Haunting the codebase",
+					"tooltip_idle": "Drifting through walls"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} at the café",
@@ -494,38 +604,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "Lv.{{level}} {{title}}",
-					"mission_control_scene": "Mission control scene"
+					"mission_control_scene": "Mission control scene",
+					"tooltip_active": "Vibe coding",
+					"tooltip_idle": "Doomscrolling TikTok"
 				} },
 				"neuralConstellationScene": {
 					"active": "active",
 					"idle": "idle",
 					"neural_constellation_animation": "Neural constellation animation",
 					"neural_constellation_text_overlay": "Neural constellation text overlay",
-					"neural_network": "Neural Network"
+					"neural_network": "Neural Network",
+					"tooltip_active": "Processing neural pathways",
+					"tooltip_idle": "Awaiting signal"
 				},
 				"officeScene": {
+					"a_b_test_done": "A/B test done",
 					"active": "Active",
+					"adding_to_lib": "Adding to lib!",
 					"agent_office": "Agent Office",
+					"always": "Always!",
+					"ch_5_has_a_bug": "Ch.5 has a bug",
+					"coffee_break": "Coffee break?",
+					"deploy_ready": "Deploy ready?",
 					"done": "Done",
 					"headquarters": "headquarters",
+					"ingested": "Ingested!",
+					"latency_up": "Latency up...",
+					"lgtm": "LGTM!",
+					"metadata_sync": "Metadata sync?",
+					"narrating_fix": "Narrating fix!",
+					"new_audiobook": "New audiobook?",
 					"no_tasks": "No tasks",
 					"office_scene": "Office scene",
 					"office_scene_labels": "Office scene labels",
-					"to_do": "To Do"
+					"plus_12_listens": "+12% listens!",
+					"review_the_pr": "Review the PR?",
+					"scaling_now": "Scaling now!",
+					"ship_it": "Ship it!",
+					"to_do": "To Do",
+					"tooltip_active": "Grinding PRs",
+					"tooltip_idle": "Waiting for CR approval"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "After deploy!",
+					"always": "Always!",
+					"aztec_timeout": "Aztec timeout",
+					"bamboo_break": "Bamboo break?",
+					"checking_aao": "Checking AAO",
+					"chess_later": "Chess later?",
+					"cr_approved": "CR approved!",
+					"deploy_ready": "Deploy ready?",
+					"latency_up": "Latency up...",
+					"lgtm": "LGTM!",
 					"panda_den": "🐼 Panda Den",
 					"panda_office_scene": "Panda office scene",
-					"panda_office_scene_labels": "Panda office scene labels"
+					"panda_office_scene_labels": "Panda office scene labels",
+					"pull_ups": "Pull-ups?",
+					"pull_ups_sign": "pull-ups",
+					"refreshing": "Refreshing!",
+					"review_the_pr": "Review the PR?",
+					"scaling_now": "Scaling now!",
+					"ship_it": "Ship it! 🐼",
+					"token_expired": "Token expired?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "All clear",
+					"data_recv": "Data recv",
 					"deep_sea_lab": "Deep Sea Lab",
+					"depth_200m": "Depth: 200m",
 					"research_station": "research station",
+					"scanning": "Scanning…",
+					"signal_ok": "Signal OK",
+					"sync_done": "Sync done",
+					"tooltip_active": "Exploring the deep",
+					"tooltip_idle": "Surfacing for air",
 					"underwater_lab_scene": "Underwater lab scene",
-					"underwater_lab_scene_labels": "Underwater lab scene labels"
+					"underwater_lab_scene_labels": "Underwater lab scene labels",
+					"vacant": "vacant"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "{{n}}/{{total}} on the savanna",
+					"tooltip_active": "On the move",
+					"tooltip_idle": "Resting",
 					"watering_hole": "Watering Hole",
 					"watering_hole_scene": "Watering hole scene",
 					"watering_hole_scene_labels": "Watering hole scene labels"
@@ -536,6 +696,8 @@ var CATALOGS = {
 					"empty": "empty",
 					"i_see": "I see!",
 					"resting": "resting",
+					"tooltip_active": "Casting spells",
+					"tooltip_idle": "Studying grimoire",
 					"wizard_tower_scene": "Wizard tower scene",
 					"wizard_tower_spell_text": "Wizard tower spell text"
 				}
@@ -641,7 +803,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "solo apariciones amistosas",
 					"kiro_ghost_haunt_animation": "Animación del fantasma de Kiro rondando",
 					"kiro_ghost_haunt_text_overlay": "Superposición de texto del fantasma de Kiro",
-					"kiro_haunt": "Ronda de Kiro"
+					"kiro_haunt": "Ronda de Kiro",
+					"tooltip_active": "Rondando el código",
+					"tooltip_idle": "Atravesando paredes"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} en el café",
@@ -669,38 +833,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "Nv.{{level}} {{title}}",
-					"mission_control_scene": "Escena de control de misión"
+					"mission_control_scene": "Escena de control de misión",
+					"tooltip_active": "Vibe coding",
+					"tooltip_idle": "Doomscrolling en TikTok"
 				} },
 				"neuralConstellationScene": {
 					"active": "activo",
 					"idle": "inactivo",
 					"neural_constellation_animation": "Animación de la constelación neuronal",
 					"neural_constellation_text_overlay": "Superposición de texto de la constelación neuronal",
-					"neural_network": "Red neuronal"
+					"neural_network": "Red neuronal",
+					"tooltip_active": "Procesando rutas neuronales",
+					"tooltip_idle": "Esperando señal"
 				},
 				"officeScene": {
+					"a_b_test_done": "Test A/B listo",
 					"active": "Activo",
+					"adding_to_lib": "¡A la biblioteca!",
 					"agent_office": "Oficina de agentes",
+					"always": "¡Siempre!",
+					"ch_5_has_a_bug": "Bug en el cap. 5",
+					"coffee_break": "¿Café?",
+					"deploy_ready": "¿Listo el deploy?",
 					"done": "Hecho",
 					"headquarters": "cuartel general",
+					"ingested": "¡Ingerido!",
+					"latency_up": "Sube la latencia…",
+					"lgtm": "¡LGTM!",
+					"metadata_sync": "¿Sync de metadatos?",
+					"narrating_fix": "¡Narrando el fix!",
+					"new_audiobook": "¿Audiolibro nuevo?",
 					"no_tasks": "Sin tareas",
 					"office_scene": "Escena de oficina",
 					"office_scene_labels": "Etiquetas de la escena de oficina",
-					"to_do": "Por hacer"
+					"plus_12_listens": "¡+12 % de escuchas!",
+					"review_the_pr": "¿Revisas el PR?",
+					"scaling_now": "¡Escalando ya!",
+					"ship_it": "¡Lánzalo!",
+					"to_do": "Por hacer",
+					"tooltip_active": "Dándole a los PR",
+					"tooltip_idle": "Esperando aprobación del CR"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "¡Después del deploy!",
+					"always": "¡Siempre!",
+					"aztec_timeout": "Timeout de Aztec",
+					"bamboo_break": "¿Pausa de bambú?",
+					"checking_aao": "Revisando AAO",
+					"chess_later": "¿Ajedrez luego?",
+					"cr_approved": "¡CR aprobado!",
+					"deploy_ready": "¿Listo el deploy?",
+					"latency_up": "Sube la latencia…",
+					"lgtm": "¡LGTM!",
 					"panda_den": "🐼 Guarida de pandas",
 					"panda_office_scene": "Escena de la oficina de pandas",
-					"panda_office_scene_labels": "Etiquetas de la escena de la oficina de pandas"
+					"panda_office_scene_labels": "Etiquetas de la escena de la oficina de pandas",
+					"pull_ups": "¿Dominadas?",
+					"pull_ups_sign": "dominadas",
+					"refreshing": "¡Renovando!",
+					"review_the_pr": "¿Revisas el PR?",
+					"scaling_now": "¡Escalando ya!",
+					"ship_it": "¡Lánzalo! 🐼",
+					"token_expired": "¿Token caducado?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "Todo despejado",
+					"data_recv": "Datos recibidos",
 					"deep_sea_lab": "Laboratorio de las profundidades",
+					"depth_200m": "Profundidad: 200 m",
 					"research_station": "estación de investigación",
+					"scanning": "Escaneando…",
+					"signal_ok": "Señal OK",
+					"sync_done": "Sync hecho",
+					"tooltip_active": "Explorando las profundidades",
+					"tooltip_idle": "Subiendo a respirar",
 					"underwater_lab_scene": "Escena del laboratorio submarino",
-					"underwater_lab_scene_labels": "Etiquetas de la escena del laboratorio submarino"
+					"underwater_lab_scene_labels": "Etiquetas de la escena del laboratorio submarino",
+					"vacant": "libre"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "{{n}}/{{total}} en la sabana",
+					"tooltip_active": "En movimiento",
+					"tooltip_idle": "Descansando",
 					"watering_hole": "Abrevadero",
 					"watering_hole_scene": "Escena del abrevadero",
 					"watering_hole_scene_labels": "Etiquetas de la escena del abrevadero"
@@ -711,6 +925,8 @@ var CATALOGS = {
 					"empty": "vacío",
 					"i_see": "¡Ya veo!",
 					"resting": "descansando",
+					"tooltip_active": "Lanzando hechizos",
+					"tooltip_idle": "Estudiando el grimorio",
 					"wizard_tower_scene": "Escena de la torre del mago",
 					"wizard_tower_spell_text": "Texto del hechizo de la torre del mago"
 				}
@@ -819,7 +1035,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "hantises amicales uniquement",
 					"kiro_ghost_haunt_animation": "Animation du fantôme Kiro",
 					"kiro_ghost_haunt_text_overlay": "Superposition de texte du fantôme Kiro",
-					"kiro_haunt": "Repaire hanté de Kiro"
+					"kiro_haunt": "Repaire hanté de Kiro",
+					"tooltip_active": "Hante le code",
+					"tooltip_idle": "Traverse les murs"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} au café",
@@ -847,38 +1065,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "Niv.{{level}} {{title}}",
-					"mission_control_scene": "Scène du centre de contrôle"
+					"mission_control_scene": "Scène du centre de contrôle",
+					"tooltip_active": "Vibe coding",
+					"tooltip_idle": "Scrolle TikTok sans fin"
 				} },
 				"neuralConstellationScene": {
 					"active": "actif",
 					"idle": "inactif",
 					"neural_constellation_animation": "Animation de constellation neuronale",
 					"neural_constellation_text_overlay": "Superposition de texte de la constellation neuronale",
-					"neural_network": "Réseau neuronal"
+					"neural_network": "Réseau neuronal",
+					"tooltip_active": "Traite les voies neuronales",
+					"tooltip_idle": "En attente de signal"
 				},
 				"officeScene": {
+					"a_b_test_done": "Test A/B terminé",
 					"active": "Actif",
+					"adding_to_lib": "Ajout à la bibli !",
 					"agent_office": "Bureau des agents",
+					"always": "Toujours !",
+					"ch_5_has_a_bug": "Bug au chap. 5",
+					"coffee_break": "Pause café ?",
+					"deploy_ready": "Déploiement prêt ?",
 					"done": "Terminé",
 					"headquarters": "quartier général",
+					"ingested": "Ingéré !",
+					"latency_up": "La latence monte…",
+					"lgtm": "LGTM !",
+					"metadata_sync": "Sync des métadonnées ?",
+					"narrating_fix": "Fix en cours de narration !",
+					"new_audiobook": "Nouveau livre audio ?",
 					"no_tasks": "Aucune tâche",
 					"office_scene": "Scène de bureau",
 					"office_scene_labels": "Étiquettes de la scène de bureau",
-					"to_do": "À faire"
+					"plus_12_listens": "+12 % d'écoutes !",
+					"review_the_pr": "Tu relis la PR ?",
+					"scaling_now": "Je scale !",
+					"ship_it": "On envoie !",
+					"to_do": "À faire",
+					"tooltip_active": "Bûche sur des PR",
+					"tooltip_idle": "Attend l'approbation du CR"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "Après le déploiement !",
+					"always": "Toujours !",
+					"aztec_timeout": "Timeout Aztec",
+					"bamboo_break": "Pause bambou ?",
+					"checking_aao": "Je vérifie AAO",
+					"chess_later": "Échecs plus tard ?",
+					"cr_approved": "CR approuvée !",
+					"deploy_ready": "Déploiement prêt ?",
+					"latency_up": "La latence monte…",
+					"lgtm": "LGTM !",
 					"panda_den": "🐼 Repaire des pandas",
 					"panda_office_scene": "Scène du bureau des pandas",
-					"panda_office_scene_labels": "Étiquettes de la scène du bureau des pandas"
+					"panda_office_scene_labels": "Étiquettes de la scène du bureau des pandas",
+					"pull_ups": "Tractions ?",
+					"pull_ups_sign": "tractions",
+					"refreshing": "Je rafraîchis !",
+					"review_the_pr": "Tu relis la PR ?",
+					"scaling_now": "Je scale !",
+					"ship_it": "On envoie ! 🐼",
+					"token_expired": "Token expiré ?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "Rien à signaler",
+					"data_recv": "Données reçues",
 					"deep_sea_lab": "Laboratoire abyssal",
+					"depth_200m": "Profondeur : 200 m",
 					"research_station": "station de recherche",
+					"scanning": "Scan en cours…",
+					"signal_ok": "Signal OK",
+					"sync_done": "Sync terminée",
+					"tooltip_active": "Explore les profondeurs",
+					"tooltip_idle": "Remonte respirer",
 					"underwater_lab_scene": "Scène du laboratoire sous-marin",
-					"underwater_lab_scene_labels": "Étiquettes de la scène du laboratoire sous-marin"
+					"underwater_lab_scene_labels": "Étiquettes de la scène du laboratoire sous-marin",
+					"vacant": "libre"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "{{n}}/{{total}} dans la savane",
+					"tooltip_active": "En déplacement",
+					"tooltip_idle": "Au repos",
 					"watering_hole": "Point d’eau",
 					"watering_hole_scene": "Scène du point d’eau",
 					"watering_hole_scene_labels": "Étiquettes de la scène du point d’eau"
@@ -889,6 +1157,8 @@ var CATALOGS = {
 					"empty": "vide",
 					"i_see": "Je vois !",
 					"resting": "au repos",
+					"tooltip_active": "Lance des sorts",
+					"tooltip_idle": "Étudie le grimoire",
 					"wizard_tower_scene": "Scène de la tour du magicien",
 					"wizard_tower_spell_text": "Texte de sort de la tour du magicien"
 				}
@@ -997,7 +1267,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "केवल दोस्ताना भूत",
 					"kiro_ghost_haunt_animation": "Kiro भूत एनिमेशन",
 					"kiro_ghost_haunt_text_overlay": "Kiro भूत टेक्स्ट ओवरले",
-					"kiro_haunt": "Kiro भूत-अड्डा"
+					"kiro_haunt": "Kiro भूत-अड्डा",
+					"tooltip_active": "कोडबेस में भटक रहा है",
+					"tooltip_idle": "दीवारों से गुज़र रहा है"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} कैफ़े में",
@@ -1025,38 +1297,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "स्तर {{level}} {{title}}",
-					"mission_control_scene": "मिशन कंट्रोल दृश्य"
+					"mission_control_scene": "मिशन कंट्रोल दृश्य",
+					"tooltip_active": "वाइब कोडिंग",
+					"tooltip_idle": "TikTok स्क्रॉल कर रहा है"
 				} },
 				"neuralConstellationScene": {
 					"active": "सक्रिय",
 					"idle": "निष्क्रिय",
 					"neural_constellation_animation": "न्यूरल तारामंडल एनिमेशन",
 					"neural_constellation_text_overlay": "न्यूरल तारामंडल टेक्स्ट ओवरले",
-					"neural_network": "न्यूरल नेटवर्क"
+					"neural_network": "न्यूरल नेटवर्क",
+					"tooltip_active": "न्यूरल पथ प्रोसेस कर रहा है",
+					"tooltip_idle": "सिग्नल का इंतज़ार"
 				},
 				"officeScene": {
+					"a_b_test_done": "A/B टेस्ट पूरा",
 					"active": "सक्रिय",
+					"adding_to_lib": "लाइब्रेरी में जोड़ रहा हूँ!",
 					"agent_office": "एजेंट ऑफ़िस",
+					"always": "हमेशा!",
+					"ch_5_has_a_bug": "अध्याय 5 में बग है",
+					"coffee_break": "कॉफ़ी ब्रेक?",
+					"deploy_ready": "डिप्लॉय तैयार?",
 					"done": "पूर्ण",
 					"headquarters": "मुख्यालय",
+					"ingested": "ले लिया!",
+					"latency_up": "लेटेंसी बढ़ रही है…",
+					"lgtm": "LGTM!",
+					"metadata_sync": "मेटाडेटा सिंक?",
+					"narrating_fix": "फ़िक्स रिकॉर्ड कर रहा हूँ!",
+					"new_audiobook": "नई ऑडियोबुक?",
 					"no_tasks": "कोई टास्क नहीं",
 					"office_scene": "ऑफ़िस दृश्य",
 					"office_scene_labels": "ऑफ़िस दृश्य के लेबल",
-					"to_do": "बाकी"
+					"plus_12_listens": "+12% सुनवाई!",
+					"review_the_pr": "PR देखोगे?",
+					"scaling_now": "अभी स्केल कर रहा हूँ!",
+					"ship_it": "भेज दो!",
+					"to_do": "बाकी",
+					"tooltip_active": "PR निपटा रहा है",
+					"tooltip_idle": "CR की मंज़ूरी का इंतज़ार"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "डिप्लॉय के बाद!",
+					"always": "हमेशा!",
+					"aztec_timeout": "Aztec टाइमआउट",
+					"bamboo_break": "बांस ब्रेक?",
+					"checking_aao": "AAO देख रहा हूँ",
+					"chess_later": "बाद में शतरंज?",
+					"cr_approved": "CR मंज़ूर!",
+					"deploy_ready": "डिप्लॉय तैयार?",
+					"latency_up": "लेटेंसी बढ़ रही है…",
+					"lgtm": "LGTM!",
 					"panda_den": "🐼 पांडा अड्डा",
 					"panda_office_scene": "पांडा ऑफ़िस दृश्य",
-					"panda_office_scene_labels": "पांडा ऑफ़िस दृश्य के लेबल"
+					"panda_office_scene_labels": "पांडा ऑफ़िस दृश्य के लेबल",
+					"pull_ups": "पुल-अप्स?",
+					"pull_ups_sign": "पुल-अप्स",
+					"refreshing": "रिफ़्रेश कर रहा हूँ!",
+					"review_the_pr": "PR देखोगे?",
+					"scaling_now": "अभी स्केल कर रहा हूँ!",
+					"ship_it": "भेज दो! 🐼",
+					"token_expired": "टोकन एक्सपायर?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "सब ठीक",
+					"data_recv": "डेटा मिला",
 					"deep_sea_lab": "गहरे समुद्र की लैब",
+					"depth_200m": "गहराई: 200 मी",
 					"research_station": "शोध केंद्र",
+					"scanning": "स्कैन हो रहा है…",
+					"signal_ok": "सिग्नल OK",
+					"sync_done": "सिंक पूरा",
+					"tooltip_active": "गहराई की खोज में",
+					"tooltip_idle": "साँस लेने ऊपर आ रहा है",
 					"underwater_lab_scene": "अंडरवाटर लैब दृश्य",
-					"underwater_lab_scene_labels": "अंडरवाटर लैब दृश्य के लेबल"
+					"underwater_lab_scene_labels": "अंडरवाटर लैब दृश्य के लेबल",
+					"vacant": "खाली"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "सवाना में {{n}}/{{total}}",
+					"tooltip_active": "चल रहा है",
+					"tooltip_idle": "आराम कर रहा है",
 					"watering_hole": "पानी का ठिकाना",
 					"watering_hole_scene": "पानी के ठिकाने का दृश्य",
 					"watering_hole_scene_labels": "पानी के ठिकाने के दृश्य के लेबल"
@@ -1067,6 +1389,8 @@ var CATALOGS = {
 					"empty": "खाली",
 					"i_see": "समझ गया!",
 					"resting": "आराम कर रहा है",
+					"tooltip_active": "जादू कर रहा है",
+					"tooltip_idle": "जादू की किताब पढ़ रहा है",
 					"wizard_tower_scene": "जादूगर की मीनार का दृश्य",
 					"wizard_tower_spell_text": "जादूगर की मीनार का मंत्र टेक्स्ट"
 				}
@@ -1172,7 +1496,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "solo apparizioni amichevoli",
 					"kiro_ghost_haunt_animation": "Animazione del fantasma Kiro",
 					"kiro_ghost_haunt_text_overlay": "Sovrapposizione di testo del fantasma Kiro",
-					"kiro_haunt": "Dimora di Kiro"
+					"kiro_haunt": "Dimora di Kiro",
+					"tooltip_active": "Infesta il codice",
+					"tooltip_idle": "Attraversa i muri"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} al caffè",
@@ -1200,38 +1526,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "Liv.{{level}} {{title}}",
-					"mission_control_scene": "Scena del centro di controllo"
+					"mission_control_scene": "Scena del centro di controllo",
+					"tooltip_active": "Vibe coding",
+					"tooltip_idle": "Scrolla TikTok senza fine"
 				} },
 				"neuralConstellationScene": {
 					"active": "attivo",
 					"idle": "inattivo",
 					"neural_constellation_animation": "Animazione della costellazione neurale",
 					"neural_constellation_text_overlay": "Sovrapposizione di testo della costellazione neurale",
-					"neural_network": "Rete neurale"
+					"neural_network": "Rete neurale",
+					"tooltip_active": "Elabora percorsi neurali",
+					"tooltip_idle": "In attesa di segnale"
 				},
 				"officeScene": {
+					"a_b_test_done": "Test A/B finito",
 					"active": "Attivo",
+					"adding_to_lib": "Lo aggiungo alla libreria!",
 					"agent_office": "Ufficio degli agenti",
+					"always": "Sempre!",
+					"ch_5_has_a_bug": "Bug nel cap. 5",
+					"coffee_break": "Pausa caffè?",
+					"deploy_ready": "Deploy pronto?",
 					"done": "Fatto",
 					"headquarters": "quartier generale",
+					"ingested": "Ingerito!",
+					"latency_up": "Latenza in aumento…",
+					"lgtm": "LGTM!",
+					"metadata_sync": "Sync dei metadati?",
+					"narrating_fix": "Sto narrando il fix!",
+					"new_audiobook": "Nuovo audiolibro?",
 					"no_tasks": "Nessuna attività",
 					"office_scene": "Scena dell'ufficio",
 					"office_scene_labels": "Etichette della scena dell'ufficio",
-					"to_do": "Da fare"
+					"plus_12_listens": "+12% di ascolti!",
+					"review_the_pr": "Revisioni la PR?",
+					"scaling_now": "Sto scalando!",
+					"ship_it": "Spediamo!",
+					"to_do": "Da fare",
+					"tooltip_active": "Macina PR",
+					"tooltip_idle": "Aspetta l'approvazione della CR"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "Dopo il deploy!",
+					"always": "Sempre!",
+					"aztec_timeout": "Timeout di Aztec",
+					"bamboo_break": "Pausa bambù?",
+					"checking_aao": "Controllo AAO",
+					"chess_later": "Scacchi dopo?",
+					"cr_approved": "CR approvata!",
+					"deploy_ready": "Deploy pronto?",
+					"latency_up": "Latenza in aumento…",
+					"lgtm": "LGTM!",
 					"panda_den": "🐼 Covo dei panda",
 					"panda_office_scene": "Scena dell'ufficio dei panda",
-					"panda_office_scene_labels": "Etichette della scena dell'ufficio dei panda"
+					"panda_office_scene_labels": "Etichette della scena dell'ufficio dei panda",
+					"pull_ups": "Trazioni?",
+					"pull_ups_sign": "trazioni",
+					"refreshing": "Lo rinnovo!",
+					"review_the_pr": "Revisioni la PR?",
+					"scaling_now": "Sto scalando!",
+					"ship_it": "Spediamo! 🐼",
+					"token_expired": "Token scaduto?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "Tutto libero",
+					"data_recv": "Dati ricevuti",
 					"deep_sea_lab": "Laboratorio degli abissi",
+					"depth_200m": "Profondità: 200 m",
 					"research_station": "stazione di ricerca",
+					"scanning": "Scansione…",
+					"signal_ok": "Segnale OK",
+					"sync_done": "Sync completato",
+					"tooltip_active": "Esplora gli abissi",
+					"tooltip_idle": "Riemerge per respirare",
 					"underwater_lab_scene": "Scena del laboratorio subacqueo",
-					"underwater_lab_scene_labels": "Etichette della scena del laboratorio subacqueo"
+					"underwater_lab_scene_labels": "Etichette della scena del laboratorio subacqueo",
+					"vacant": "libero"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "{{n}}/{{total}} nella savana",
+					"tooltip_active": "In movimento",
+					"tooltip_idle": "A riposo",
 					"watering_hole": "Pozza d'acqua",
 					"watering_hole_scene": "Scena della pozza d'acqua",
 					"watering_hole_scene_labels": "Etichette della scena della pozza d'acqua"
@@ -1242,6 +1618,8 @@ var CATALOGS = {
 					"empty": "vuoto",
 					"i_see": "Capisco!",
 					"resting": "a riposo",
+					"tooltip_active": "Lancia incantesimi",
+					"tooltip_idle": "Studia il grimorio",
 					"wizard_tower_scene": "Scena della torre del mago",
 					"wizard_tower_spell_text": "Testo dell'incantesimo della torre del mago"
 				}
@@ -1350,7 +1728,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "友好的な幽霊だけ",
 					"kiro_ghost_haunt_animation": "Kiro ゴーストの出没アニメーション",
 					"kiro_ghost_haunt_text_overlay": "Kiro ゴーストの出没テキストオーバーレイ",
-					"kiro_haunt": "Kiro ゴースト"
+					"kiro_haunt": "Kiro ゴースト",
+					"tooltip_active": "コードベースに出没中",
+					"tooltip_idle": "壁をすり抜け中"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "カフェに {{n}}/{{total}} 人",
@@ -1378,38 +1758,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "Lv.{{level}} {{title}}",
-					"mission_control_scene": "ミッションコントロールのシーン"
+					"mission_control_scene": "ミッションコントロールのシーン",
+					"tooltip_active": "バイブコーディング中",
+					"tooltip_idle": "TikTok を延々スクロール中"
 				} },
 				"neuralConstellationScene": {
 					"active": "アクティブ",
 					"idle": "アイドル",
 					"neural_constellation_animation": "ニューラル星座のアニメーション",
 					"neural_constellation_text_overlay": "ニューラル星座のテキストオーバーレイ",
-					"neural_network": "ニューラルネットワーク"
+					"neural_network": "ニューラルネットワーク",
+					"tooltip_active": "ニューラル経路を処理中",
+					"tooltip_idle": "信号待ち"
 				},
 				"officeScene": {
+					"a_b_test_done": "A/B テスト完了",
 					"active": "アクティブ",
+					"adding_to_lib": "ライブラリに追加！",
 					"agent_office": "エージェントオフィス",
+					"always": "もちろん！",
+					"ch_5_has_a_bug": "5 章にバグ",
+					"coffee_break": "コーヒー休憩？",
+					"deploy_ready": "デプロイできる？",
 					"done": "完了",
 					"headquarters": "本部",
+					"ingested": "取り込み完了！",
+					"latency_up": "レイテンシ上昇…",
+					"lgtm": "LGTM！",
+					"metadata_sync": "メタデータ同期？",
+					"narrating_fix": "修正をナレーション中！",
+					"new_audiobook": "新しいオーディオブック？",
 					"no_tasks": "タスクなし",
 					"office_scene": "オフィスのシーン",
 					"office_scene_labels": "オフィスシーンのラベル",
-					"to_do": "未着手"
+					"plus_12_listens": "再生 +12%！",
+					"review_the_pr": "PR 見てくれる？",
+					"scaling_now": "スケール中！",
+					"ship_it": "出そう！",
+					"to_do": "未着手",
+					"tooltip_active": "PR を黙々と処理中",
+					"tooltip_idle": "CR 承認待ち"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "デプロイ後に！",
+					"always": "もちろん！",
+					"aztec_timeout": "Aztec タイムアウト",
+					"bamboo_break": "竹休憩？",
+					"checking_aao": "AAO 確認中",
+					"chess_later": "あとでチェス？",
+					"cr_approved": "CR 承認！",
+					"deploy_ready": "デプロイできる？",
+					"latency_up": "レイテンシ上昇…",
+					"lgtm": "LGTM！",
 					"panda_den": "🐼 パンダのすみか",
 					"panda_office_scene": "パンダオフィスのシーン",
-					"panda_office_scene_labels": "パンダオフィスシーンのラベル"
+					"panda_office_scene_labels": "パンダオフィスシーンのラベル",
+					"pull_ups": "懸垂する？",
+					"pull_ups_sign": "懸垂",
+					"refreshing": "更新中！",
+					"review_the_pr": "PR 見てくれる？",
+					"scaling_now": "スケール中！",
+					"ship_it": "出そう！🐼",
+					"token_expired": "トークン切れ？"
 				},
 				"underwaterLabScene": {
+					"all_clear": "異常なし",
+					"data_recv": "データ受信",
 					"deep_sea_lab": "深海ラボ",
+					"depth_200m": "深度：200m",
 					"research_station": "研究ステーション",
+					"scanning": "スキャン中…",
+					"signal_ok": "信号 OK",
+					"sync_done": "同期完了",
+					"tooltip_active": "深海を探索中",
+					"tooltip_idle": "息継ぎに浮上中",
 					"underwater_lab_scene": "海中ラボのシーン",
-					"underwater_lab_scene_labels": "海中ラボシーンのラベル"
+					"underwater_lab_scene_labels": "海中ラボシーンのラベル",
+					"vacant": "空き"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "サバンナに {{n}}/{{total}}",
+					"tooltip_active": "移動中",
+					"tooltip_idle": "休憩中",
 					"watering_hole": "水飲み場",
 					"watering_hole_scene": "水飲み場のシーン",
 					"watering_hole_scene_labels": "水飲み場シーンのラベル"
@@ -1420,6 +1850,8 @@ var CATALOGS = {
 					"empty": "空き",
 					"i_see": "なるほど！",
 					"resting": "休憩中",
+					"tooltip_active": "呪文を詠唱中",
+					"tooltip_idle": "魔導書を研究中",
 					"wizard_tower_scene": "魔法使いの塔のシーン",
 					"wizard_tower_spell_text": "魔法使いの塔の呪文テキスト"
 				}
@@ -1522,7 +1954,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "친절한 유령만",
 					"kiro_ghost_haunt_animation": "Kiro 유령 출몰 애니메이션",
 					"kiro_ghost_haunt_text_overlay": "Kiro 유령 출몰 텍스트 오버레이",
-					"kiro_haunt": "Kiro 유령 출몰"
+					"kiro_haunt": "Kiro 유령 출몰",
+					"tooltip_active": "코드베이스에 출몰 중",
+					"tooltip_idle": "벽을 통과해 떠도는 중"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "카페에 {{n}}/{{total}}명",
@@ -1550,38 +1984,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "Lv.{{level}} {{title}}",
-					"mission_control_scene": "미션 컨트롤 장면"
+					"mission_control_scene": "미션 컨트롤 장면",
+					"tooltip_active": "바이브 코딩 중",
+					"tooltip_idle": "TikTok 둠스크롤 중"
 				} },
 				"neuralConstellationScene": {
 					"active": "활성",
 					"idle": "대기",
 					"neural_constellation_animation": "뉴럴 별자리 애니메이션",
 					"neural_constellation_text_overlay": "뉴럴 별자리 텍스트 오버레이",
-					"neural_network": "뉴럴 네트워크"
+					"neural_network": "뉴럴 네트워크",
+					"tooltip_active": "신경 경로 처리 중",
+					"tooltip_idle": "신호 대기 중"
 				},
 				"officeScene": {
+					"a_b_test_done": "A/B 테스트 완료",
 					"active": "활성",
+					"adding_to_lib": "라이브러리에 추가!",
 					"agent_office": "에이전트 오피스",
+					"always": "당연히!",
+					"ch_5_has_a_bug": "5장에 버그",
+					"coffee_break": "커피 한잔?",
+					"deploy_ready": "배포 준비됐어?",
 					"done": "완료",
 					"headquarters": "본부",
+					"ingested": "적재 완료!",
+					"latency_up": "지연 시간 증가…",
+					"lgtm": "LGTM!",
+					"metadata_sync": "메타데이터 동기화?",
+					"narrating_fix": "수정 녹음 중!",
+					"new_audiobook": "새 오디오북?",
 					"no_tasks": "태스크 없음",
 					"office_scene": "오피스 장면",
 					"office_scene_labels": "오피스 장면 레이블",
-					"to_do": "할 일"
+					"plus_12_listens": "청취 +12%!",
+					"review_the_pr": "PR 봐줄래?",
+					"scaling_now": "지금 확장 중!",
+					"ship_it": "출시!",
+					"to_do": "할 일",
+					"tooltip_active": "PR 갈아 넣는 중",
+					"tooltip_idle": "CR 승인 대기 중"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "배포 끝나고!",
+					"always": "당연히!",
+					"aztec_timeout": "Aztec 타임아웃",
+					"bamboo_break": "대나무 간식?",
+					"checking_aao": "AAO 확인 중",
+					"chess_later": "나중에 체스?",
+					"cr_approved": "CR 승인됨!",
+					"deploy_ready": "배포 준비됐어?",
+					"latency_up": "지연 시간 증가…",
+					"lgtm": "LGTM!",
 					"panda_den": "🐼 판다 소굴",
 					"panda_office_scene": "판다 오피스 장면",
-					"panda_office_scene_labels": "판다 오피스 장면 레이블"
+					"panda_office_scene_labels": "판다 오피스 장면 레이블",
+					"pull_ups": "턱걸이?",
+					"pull_ups_sign": "턱걸이",
+					"refreshing": "갱신 중!",
+					"review_the_pr": "PR 봐줄래?",
+					"scaling_now": "지금 확장 중!",
+					"ship_it": "출시! 🐼",
+					"token_expired": "토큰 만료?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "이상 없음",
+					"data_recv": "데이터 수신",
 					"deep_sea_lab": "심해 연구소",
+					"depth_200m": "수심: 200m",
 					"research_station": "연구 기지",
+					"scanning": "스캔 중…",
+					"signal_ok": "신호 양호",
+					"sync_done": "동기화 완료",
+					"tooltip_active": "심해 탐사 중",
+					"tooltip_idle": "숨 쉬러 올라오는 중",
 					"underwater_lab_scene": "수중 연구소 장면",
-					"underwater_lab_scene_labels": "수중 연구소 장면 레이블"
+					"underwater_lab_scene_labels": "수중 연구소 장면 레이블",
+					"vacant": "비어 있음"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "사바나에 {{n}}/{{total}}",
+					"tooltip_active": "이동 중",
+					"tooltip_idle": "휴식 중",
 					"watering_hole": "물웅덩이",
 					"watering_hole_scene": "물웅덩이 장면",
 					"watering_hole_scene_labels": "물웅덩이 장면 레이블"
@@ -1592,6 +2076,8 @@ var CATALOGS = {
 					"empty": "비어 있음",
 					"i_see": "그렇군요!",
 					"resting": "휴식 중",
+					"tooltip_active": "주문 시전 중",
+					"tooltip_idle": "마법서 연구 중",
 					"wizard_tower_scene": "마법사 탑 장면",
 					"wizard_tower_spell_text": "마법사 탑 주문 텍스트"
 				}
@@ -1694,7 +2180,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "só assombrações amigáveis",
 					"kiro_ghost_haunt_animation": "Animação da assombração do fantasma Kiro",
 					"kiro_ghost_haunt_text_overlay": "Sobreposição de texto do fantasma Kiro",
-					"kiro_haunt": "Assombração Kiro"
+					"kiro_haunt": "Assombração Kiro",
+					"tooltip_active": "Assombrando o código",
+					"tooltip_idle": "Atravessando paredes"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} no café",
@@ -1722,38 +2210,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "Nv.{{level}} {{title}}",
-					"mission_control_scene": "Cena do centro de controle"
+					"mission_control_scene": "Cena do centro de controle",
+					"tooltip_active": "Vibe coding",
+					"tooltip_idle": "Rolando o TikTok sem parar"
 				} },
 				"neuralConstellationScene": {
 					"active": "ativo",
 					"idle": "ocioso",
 					"neural_constellation_animation": "Animação da constelação neural",
 					"neural_constellation_text_overlay": "Sobreposição de texto da constelação neural",
-					"neural_network": "Rede Neural"
+					"neural_network": "Rede Neural",
+					"tooltip_active": "Processando vias neurais",
+					"tooltip_idle": "Aguardando sinal"
 				},
 				"officeScene": {
+					"a_b_test_done": "Teste A/B concluído",
 					"active": "Ativo",
+					"adding_to_lib": "Indo pra biblioteca!",
 					"agent_office": "Escritório dos Agentes",
+					"always": "Sempre!",
+					"ch_5_has_a_bug": "Bug no cap. 5",
+					"coffee_break": "Pausa pro café?",
+					"deploy_ready": "Deploy pronto?",
 					"done": "Concluído",
 					"headquarters": "sede",
+					"ingested": "Ingerido!",
+					"latency_up": "Latência subindo…",
+					"lgtm": "LGTM!",
+					"metadata_sync": "Sync de metadados?",
+					"narrating_fix": "Narrando o fix!",
+					"new_audiobook": "Audiolivro novo?",
 					"no_tasks": "Sem tarefas",
 					"office_scene": "Cena do escritório",
 					"office_scene_labels": "Rótulos da cena do escritório",
-					"to_do": "A Fazer"
+					"plus_12_listens": "+12% de escutas!",
+					"review_the_pr": "Revisa o PR?",
+					"scaling_now": "Escalando agora!",
+					"ship_it": "Manda!",
+					"to_do": "A Fazer",
+					"tooltip_active": "Ralando nos PRs",
+					"tooltip_idle": "Aguardando aprovação do CR"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "Depois do deploy!",
+					"always": "Sempre!",
+					"aztec_timeout": "Timeout no Aztec",
+					"bamboo_break": "Pausa pro bambu?",
+					"checking_aao": "Checando o AAO",
+					"chess_later": "Xadrez depois?",
+					"cr_approved": "CR aprovado!",
+					"deploy_ready": "Deploy pronto?",
+					"latency_up": "Latência subindo…",
+					"lgtm": "LGTM!",
 					"panda_den": "🐼 Covil dos Pandas",
 					"panda_office_scene": "Cena do escritório dos pandas",
-					"panda_office_scene_labels": "Rótulos da cena do escritório dos pandas"
+					"panda_office_scene_labels": "Rótulos da cena do escritório dos pandas",
+					"pull_ups": "Barra fixa?",
+					"pull_ups_sign": "barra fixa",
+					"refreshing": "Renovando!",
+					"review_the_pr": "Revisa o PR?",
+					"scaling_now": "Escalando agora!",
+					"ship_it": "Manda! 🐼",
+					"token_expired": "Token expirou?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "Tudo limpo",
+					"data_recv": "Dados recebidos",
 					"deep_sea_lab": "Laboratório das Profundezas",
+					"depth_200m": "Profundidade: 200 m",
 					"research_station": "estação de pesquisa",
+					"scanning": "Escaneando…",
+					"signal_ok": "Sinal OK",
+					"sync_done": "Sync concluído",
+					"tooltip_active": "Explorando as profundezas",
+					"tooltip_idle": "Subindo pra respirar",
 					"underwater_lab_scene": "Cena do laboratório submarino",
-					"underwater_lab_scene_labels": "Rótulos da cena do laboratório submarino"
+					"underwater_lab_scene_labels": "Rótulos da cena do laboratório submarino",
+					"vacant": "livre"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "{{n}}/{{total}} na savana",
+					"tooltip_active": "Em movimento",
+					"tooltip_idle": "Descansando",
 					"watering_hole": "Bebedouro",
 					"watering_hole_scene": "Cena do bebedouro",
 					"watering_hole_scene_labels": "Rótulos da cena do bebedouro"
@@ -1764,6 +2302,8 @@ var CATALOGS = {
 					"empty": "vazio",
 					"i_see": "Entendi!",
 					"resting": "descansando",
+					"tooltip_active": "Lançando feitiços",
+					"tooltip_idle": "Estudando o grimório",
 					"wizard_tower_scene": "Cena da torre do mago",
 					"wizard_tower_spell_text": "Texto do feitiço da torre do mago"
 				}
@@ -1872,7 +2412,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "только дружелюбные призраки",
 					"kiro_ghost_haunt_animation": "Анимация призрака Kiro",
 					"kiro_ghost_haunt_text_overlay": "Текстовый слой анимации призрака Kiro",
-					"kiro_haunt": "Призраки Kiro"
+					"kiro_haunt": "Призраки Kiro",
+					"tooltip_active": "Бродит по кодовой базе",
+					"tooltip_idle": "Проплывает сквозь стены"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} в кафе",
@@ -1900,38 +2442,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "Ур.{{level}} {{title}}",
-					"mission_control_scene": "Сцена центра управления"
+					"mission_control_scene": "Сцена центра управления",
+					"tooltip_active": "Вайб-кодинг",
+					"tooltip_idle": "Листает TikTok"
 				} },
 				"neuralConstellationScene": {
 					"active": "активно",
 					"idle": "простой",
 					"neural_constellation_animation": "Анимация нейронного созвездия",
 					"neural_constellation_text_overlay": "Текстовый слой нейронного созвездия",
-					"neural_network": "Нейросеть"
+					"neural_network": "Нейросеть",
+					"tooltip_active": "Обрабатывает нейронные пути",
+					"tooltip_idle": "Ждёт сигнал"
 				},
 				"officeScene": {
+					"a_b_test_done": "A/B-тест готов",
 					"active": "Активно",
+					"adding_to_lib": "Добавляю в библиотеку!",
 					"agent_office": "Офис агентов",
+					"always": "Всегда!",
+					"ch_5_has_a_bug": "Баг в 5-й главе",
+					"coffee_break": "Кофе-брейк?",
+					"deploy_ready": "Деплой готов?",
 					"done": "Готово",
 					"headquarters": "штаб",
+					"ingested": "Загружено!",
+					"latency_up": "Задержка растёт…",
+					"lgtm": "LGTM!",
+					"metadata_sync": "Синк метаданных?",
+					"narrating_fix": "Начитываю фикс!",
+					"new_audiobook": "Новая аудиокнига?",
 					"no_tasks": "Нет задач",
 					"office_scene": "Сцена офиса",
 					"office_scene_labels": "Подписи сцены офиса",
-					"to_do": "К выполнению"
+					"plus_12_listens": "+12% прослушиваний!",
+					"review_the_pr": "Глянешь PR?",
+					"scaling_now": "Масштабирую!",
+					"ship_it": "Выкатываем!",
+					"to_do": "К выполнению",
+					"tooltip_active": "Пилит PR",
+					"tooltip_idle": "Ждёт одобрения CR"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "После деплоя!",
+					"always": "Всегда!",
+					"aztec_timeout": "Таймаут Aztec",
+					"bamboo_break": "Бамбуковый перерыв?",
+					"checking_aao": "Проверяю AAO",
+					"chess_later": "Шахматы потом?",
+					"cr_approved": "CR одобрен!",
+					"deploy_ready": "Деплой готов?",
+					"latency_up": "Задержка растёт…",
+					"lgtm": "LGTM!",
 					"panda_den": "🐼 Логово панды",
 					"panda_office_scene": "Сцена офиса панд",
-					"panda_office_scene_labels": "Подписи сцены офиса панд"
+					"panda_office_scene_labels": "Подписи сцены офиса панд",
+					"pull_ups": "Подтягивания?",
+					"pull_ups_sign": "турник",
+					"refreshing": "Обновляю!",
+					"review_the_pr": "Глянешь PR?",
+					"scaling_now": "Масштабирую!",
+					"ship_it": "Выкатываем! 🐼",
+					"token_expired": "Токен протух?"
 				},
 				"underwaterLabScene": {
+					"all_clear": "Всё чисто",
+					"data_recv": "Данные получены",
 					"deep_sea_lab": "Глубоководная лаборатория",
+					"depth_200m": "Глубина: 200 м",
 					"research_station": "исследовательская станция",
+					"scanning": "Сканирую…",
+					"signal_ok": "Сигнал OK",
+					"sync_done": "Синк готов",
+					"tooltip_active": "Исследует глубины",
+					"tooltip_idle": "Всплывает за воздухом",
 					"underwater_lab_scene": "Сцена подводной лаборатории",
-					"underwater_lab_scene_labels": "Подписи сцены подводной лаборатории"
+					"underwater_lab_scene_labels": "Подписи сцены подводной лаборатории",
+					"vacant": "свободно"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "{{n}}/{{total}} в саванне",
+					"tooltip_active": "В пути",
+					"tooltip_idle": "Отдыхает",
 					"watering_hole": "Водопой",
 					"watering_hole_scene": "Сцена водопоя",
 					"watering_hole_scene_labels": "Подписи сцены водопоя"
@@ -1942,6 +2534,8 @@ var CATALOGS = {
 					"empty": "пусто",
 					"i_see": "Понятно!",
 					"resting": "отдыхает",
+					"tooltip_active": "Читает заклинания",
+					"tooltip_idle": "Изучает гримуар",
 					"wizard_tower_scene": "Сцена башни волшебника",
 					"wizard_tower_spell_text": "Текст заклинания в башне волшебника"
 				}
@@ -2053,7 +2647,9 @@ var CATALOGS = {
 					"friendly_hauntings_only": "仅限友好出没",
 					"kiro_ghost_haunt_animation": "Kiro 幽灵出没动画",
 					"kiro_ghost_haunt_text_overlay": "Kiro 幽灵出没文字浮层",
-					"kiro_haunt": "Kiro 出没"
+					"kiro_haunt": "Kiro 出没",
+					"tooltip_active": "在代码库里出没",
+					"tooltip_idle": "穿墙飘荡"
 				},
 				"hanoiScene": {
 					"at_the_cafe": "{{n}}/{{total}} 在咖啡馆",
@@ -2081,38 +2677,88 @@ var CATALOGS = {
 				},
 				"missionControl": { "missionControlScene": {
 					"lv_level_title": "{{level}} 级 {{title}}",
-					"mission_control_scene": "任务控制中心场景"
+					"mission_control_scene": "任务控制中心场景",
+					"tooltip_active": "Vibe coding 中",
+					"tooltip_idle": "刷 TikTok 中"
 				} },
 				"neuralConstellationScene": {
 					"active": "活跃",
 					"idle": "空闲",
 					"neural_constellation_animation": "神经星座动画",
 					"neural_constellation_text_overlay": "神经星座文字浮层",
-					"neural_network": "神经网络"
+					"neural_network": "神经网络",
+					"tooltip_active": "处理神经通路",
+					"tooltip_idle": "等待信号"
 				},
 				"officeScene": {
+					"a_b_test_done": "A/B 测试结束",
 					"active": "进行中",
+					"adding_to_lib": "加进库里！",
 					"agent_office": "代理办公室",
+					"always": "必须的！",
+					"ch_5_has_a_bug": "第 5 章有 bug",
+					"coffee_break": "喝咖啡？",
+					"deploy_ready": "可以部署了？",
 					"done": "已完成",
 					"headquarters": "总部",
+					"ingested": "已入库！",
+					"latency_up": "延迟升高…",
+					"lgtm": "LGTM！",
+					"metadata_sync": "元数据同步？",
+					"narrating_fix": "正在录修复！",
+					"new_audiobook": "新有声书？",
 					"no_tasks": "暂无任务",
 					"office_scene": "办公室场景",
 					"office_scene_labels": "办公室场景标签",
-					"to_do": "待办"
+					"plus_12_listens": "收听 +12%！",
+					"review_the_pr": "看下 PR？",
+					"scaling_now": "马上扩容！",
+					"ship_it": "发！",
+					"to_do": "待办",
+					"tooltip_active": "肝 PR 中",
+					"tooltip_idle": "等待 CR 批准"
 				},
 				"pandaOfficeScene": {
+					"after_deploy": "部署完再说！",
+					"always": "必须的！",
+					"aztec_timeout": "Aztec 超时",
+					"bamboo_break": "吃竹子去？",
+					"checking_aao": "查 AAO 中",
+					"chess_later": "待会下棋？",
+					"cr_approved": "CR 批了！",
+					"deploy_ready": "可以部署了？",
+					"latency_up": "延迟升高…",
+					"lgtm": "LGTM！",
 					"panda_den": "🐼 熊猫窝",
 					"panda_office_scene": "熊猫办公室场景",
-					"panda_office_scene_labels": "熊猫办公室场景标签"
+					"panda_office_scene_labels": "熊猫办公室场景标签",
+					"pull_ups": "做引体？",
+					"pull_ups_sign": "引体向上",
+					"refreshing": "刷新中！",
+					"review_the_pr": "看下 PR？",
+					"scaling_now": "马上扩容！",
+					"ship_it": "发！🐼",
+					"token_expired": "Token 过期了？"
 				},
 				"underwaterLabScene": {
+					"all_clear": "一切正常",
+					"data_recv": "收到数据",
 					"deep_sea_lab": "深海实验室",
+					"depth_200m": "深度：200 米",
 					"research_station": "研究站",
+					"scanning": "扫描中…",
+					"signal_ok": "信号正常",
+					"sync_done": "同步完成",
+					"tooltip_active": "探索深海",
+					"tooltip_idle": "上浮换气",
 					"underwater_lab_scene": "水下实验室场景",
-					"underwater_lab_scene_labels": "水下实验室场景标签"
+					"underwater_lab_scene_labels": "水下实验室场景标签",
+					"vacant": "空闲"
 				},
 				"wateringHoleScene": {
 					"on_the_savanna": "{{n}}/{{total}} 只在草原上",
+					"tooltip_active": "行进中",
+					"tooltip_idle": "休息中",
 					"watering_hole": "水源地",
 					"watering_hole_scene": "水源地场景",
 					"watering_hole_scene_labels": "水源地场景标签"
@@ -2123,6 +2769,8 @@ var CATALOGS = {
 					"empty": "空位",
 					"i_see": "原来如此！",
 					"resting": "休息中",
+					"tooltip_active": "施法中",
+					"tooltip_idle": "研读魔法书",
 					"wizard_tower_scene": "巫师塔场景",
 					"wizard_tower_spell_text": "巫师塔法术文字"
 				}
@@ -3718,8 +4366,12 @@ function useSceneInteraction(canvasRef, agentsRef, W, H, theme, hitRadius = 10, 
 }
 // src/pages/scenes/OfficeScene.tsx
 var OFFICE_THEME$1 = {
-	active: "Grinding PRs",
-	idle: "Waiting for CR approval"
+	get active() {
+		return i18nT("pages.scenes.officeScene.tooltip_active");
+	},
+	get idle() {
+		return i18nT("pages.scenes.officeScene.tooltip_idle");
+	}
 };
 var W$7 = 440;
 var H$7 = 300;
@@ -3897,14 +4549,14 @@ var COL$4 = {
 	headphones: "#555"
 };
 var CHAT_LINES$1 = [
-	["New audiobook?", "Adding to lib!"],
-	["Ch.5 has a bug", "Narrating fix!"],
-	["Deploy ready?", "Ship it!"],
-	["Review the PR?", "LGTM!"],
-	["Metadata sync?", "Ingested!"],
-	["Latency up...", "Scaling now!"],
-	["Coffee break?", "Always!"],
-	["A/B test done", "+12% listens!"]
+	["pages.scenes.officeScene.new_audiobook", "pages.scenes.officeScene.adding_to_lib"],
+	["pages.scenes.officeScene.ch_5_has_a_bug", "pages.scenes.officeScene.narrating_fix"],
+	["pages.scenes.officeScene.deploy_ready", "pages.scenes.officeScene.ship_it"],
+	["pages.scenes.officeScene.review_the_pr", "pages.scenes.officeScene.lgtm"],
+	["pages.scenes.officeScene.metadata_sync", "pages.scenes.officeScene.ingested"],
+	["pages.scenes.officeScene.latency_up", "pages.scenes.officeScene.scaling_now"],
+	["pages.scenes.officeScene.coffee_break", "pages.scenes.officeScene.always"],
+	["pages.scenes.officeScene.a_b_test_done", "pages.scenes.officeScene.plus_12_listens"]
 ];
 var COFFEE_MACHINE$1 = {
 	x: 390,
@@ -4139,7 +4791,7 @@ function OfficeScene({ agents, visible = true }) {
 				if (i > 0) d(x + cw * i, y, .5, h, "#bbb");
 				T.fillStyle = "#888";
 				T.font = sceneFont("label");
-				T.fillText(label, (x + cw * i + 1) * S$8, (y + 4) * S$8);
+				T.fillText(label, (x + cw * i + 1) * S$8, (y + 4) * S$8, (cw - 2) * S$8);
 			});
 			const colors = [
 				"#ffe066",
@@ -4298,7 +4950,7 @@ function OfficeScene({ agents, visible = true }) {
 						d(ix + 3, iy + 1, 1, 2, COL$4.headphones);
 				}
 			});
-			if (!occupied) drawLabel(T, "empty", (dx + 15) * S$8, (dy + 1) * S$8, {
+			if (!occupied) drawLabel(T, i18nT("pages.scenes.wizardTowerScene.empty"), (dx + 15) * S$8, (dy + 1) * S$8, {
 				role: "label",
 				color: "#555",
 				bgColor: "#333",
@@ -4351,7 +5003,7 @@ function OfficeScene({ agents, visible = true }) {
 			const kindEmoji = a.kind === "cron" ? "⏰" : a.kind === "spawn" ? "🔀" : "💬";
 			X.font = 2 * S$8 + "px monospace";
 			X.fillText(kindEmoji, (bx + 8) * S$8, (by - 5 + bob) * S$8);
-			drawLabel(T, a.running ? "active" : "idle", (bx + 4) * S$8, (by - 10 + bob) * S$8, {
+			drawLabel(T, a.running ? i18nT("pages.scenes.neuralConstellationScene.active") : i18nT("pages.scenes.neuralConstellationScene.idle"), (bx + 4) * S$8, (by - 10 + bob) * S$8, {
 				role: "status",
 				color: a.running ? "#4f4" : "#888",
 				bgColor: "rgba(0,0,0,0.5)",
@@ -4472,8 +5124,8 @@ function OfficeScene({ agents, visible = true }) {
 				if (bothArrived && minTimer === 60) {
 					const lines = CHAT_LINES$1[Math.random() * CHAT_LINES$1.length | 0];
 					speechRef.current = {
-						a: lines[0],
-						b: lines[1]
+						a: i18nT(lines[0]),
+						b: i18nT(lines[1])
 					};
 				}
 			}
@@ -4592,8 +5244,12 @@ function OfficeScene({ agents, visible = true }) {
 }
 // src/pages/scenes/PandaOfficeScene.tsx
 var OFFICE_THEME = {
-	active: "Grinding PRs",
-	idle: "Waiting for CR approval"
+	get active() {
+		return i18nT("pages.scenes.officeScene.tooltip_active");
+	},
+	get idle() {
+		return i18nT("pages.scenes.officeScene.tooltip_idle");
+	}
 };
 var PANDA_WHITE = "#f5f5f5";
 var PANDA_BLACK = "#222";
@@ -4786,14 +5442,14 @@ var COL$3 = {
 	pullBarDark: "#444"
 };
 var CHAT_LINES = [
-	["Token expired?", "Refreshing!"],
-	["CR approved!", "Ship it! 🐼"],
-	["Deploy ready?", "Bamboo break?"],
-	["Review the PR?", "LGTM!"],
-	["Aztec timeout", "Scaling now!"],
-	["Latency up...", "Checking AAO"],
-	["Chess later?", "Always!"],
-	["Pull-ups?", "After deploy!"]
+	["pages.scenes.pandaOfficeScene.token_expired", "pages.scenes.pandaOfficeScene.refreshing"],
+	["pages.scenes.pandaOfficeScene.cr_approved", "pages.scenes.pandaOfficeScene.ship_it"],
+	["pages.scenes.pandaOfficeScene.deploy_ready", "pages.scenes.pandaOfficeScene.bamboo_break"],
+	["pages.scenes.pandaOfficeScene.review_the_pr", "pages.scenes.pandaOfficeScene.lgtm"],
+	["pages.scenes.pandaOfficeScene.aztec_timeout", "pages.scenes.pandaOfficeScene.scaling_now"],
+	["pages.scenes.pandaOfficeScene.latency_up", "pages.scenes.pandaOfficeScene.checking_aao"],
+	["pages.scenes.pandaOfficeScene.chess_later", "pages.scenes.pandaOfficeScene.always"],
+	["pages.scenes.pandaOfficeScene.pull_ups", "pages.scenes.pandaOfficeScene.after_deploy"]
 ];
 var COFFEE_MACHINE = {
 	x: 390,
@@ -4975,7 +5631,7 @@ function PandaOfficeScene({ agents, visible = true }) {
 			markAgentsKnown("panda-office", [src.id]);
 		});
 		kanbanRef.current = capped.filter((s) => s.running).map((s) => s.name).slice(0, 4);
-		if (kanbanRef.current.length === 0) kanbanRef.current = ["No tasks"];
+		if (kanbanRef.current.length === 0) kanbanRef.current = [i18nT("pages.scenes.officeScene.no_tasks")];
 		agentsRef.current = newAgents;
 		setAgentCount(newAgents.length);
 		pruneAgents("panda-office", newAgents.map((a) => a.id));
@@ -5075,16 +5731,16 @@ function PandaOfficeScene({ agents, visible = true }) {
 			d(x - 1, y - 1, w + 2, h + 2, COL$3.whiteboardFrame);
 			d(x, y, w, h, COL$3.whiteboard);
 			const cols = [
-				"To Do",
-				"Active",
-				"Done"
+				i18nT("pages.scenes.officeScene.to_do"),
+				i18nT("pages.scenes.officeScene.active"),
+				i18nT("pages.scenes.officeScene.done")
 			];
 			const cw = w / 3;
 			cols.forEach((label, i) => {
 				if (i > 0) d(x + cw * i, y, .5, h, "#bbb");
 				T.fillStyle = "#888";
 				T.font = sceneFont("label");
-				T.fillText(label, (x + cw * i + 1) * S$7, (y + 4) * S$7);
+				T.fillText(label, (x + cw * i + 1) * S$7, (y + 4) * S$7, (cw - 2) * S$7);
 			});
 			const colors = [
 				"#ffe066",
@@ -5138,7 +5794,7 @@ function PandaOfficeScene({ agents, visible = true }) {
 			d(px + 1, py + 1, 24, 1, "#888");
 			d(px - 1, py + 26, 4, 2, COL$3.pullBarDark);
 			d(px + 23, py + 26, 4, 2, COL$3.pullBarDark);
-			drawLabel(T, "pull-ups", (px + 13) * S$7, (py - 3) * S$7, {
+			drawLabel(T, i18nT("pages.scenes.pandaOfficeScene.pull_ups_sign"), (px + 13) * S$7, (py - 3) * S$7, {
 				role: "label",
 				color: "#888",
 				bgColor: "rgba(0,0,0,0.4)",
@@ -5247,7 +5903,7 @@ function PandaOfficeScene({ agents, visible = true }) {
 						d(ix + 3, iy + 1, 1, 2, COL$3.headphones);
 				}
 			});
-			if (!occupied) drawLabel(T, "empty", (dx + 15) * S$7, (dy + 1) * S$7, {
+			if (!occupied) drawLabel(T, i18nT("pages.scenes.wizardTowerScene.empty"), (dx + 15) * S$7, (dy + 1) * S$7, {
 				role: "label",
 				color: "#555",
 				bgColor: "#333",
@@ -5305,7 +5961,7 @@ function PandaOfficeScene({ agents, visible = true }) {
 			const kindEmoji = a.kind === "cron" ? "⏰" : a.kind === "spawn" ? "🔀" : "💬";
 			X.font = "6px monospace";
 			X.fillText(kindEmoji, (bx + 8) * S$7, (by - 6 + bob) * S$7);
-			drawLabel(T, a.running ? "active" : "idle", (bx + 4) * S$7, (by - 11 + bob) * S$7, {
+			drawLabel(T, a.running ? i18nT("pages.scenes.neuralConstellationScene.active") : i18nT("pages.scenes.neuralConstellationScene.idle"), (bx + 4) * S$7, (by - 11 + bob) * S$7, {
 				role: "status",
 				color: a.running ? "#4f4" : "#888",
 				bgColor: "rgba(0,0,0,0.5)",
@@ -5409,11 +6065,11 @@ function PandaOfficeScene({ agents, visible = true }) {
 				collabRef.current = [a, b];
 				const lines = CHAT_LINES[Math.random() * CHAT_LINES.length | 0];
 				speechRef.current = {
-					a: lines[0],
+					a: i18nT(lines[0]),
 					b: ""
 				};
 				timeouts.push(window.setTimeout(() => {
-					speechRef.current.b = lines[1];
+					speechRef.current.b = i18nT(lines[1]);
 				}, 1200));
 				timeouts.push(window.setTimeout(() => {
 					const live = agentsRef.current;
@@ -5554,8 +6210,12 @@ function PandaOfficeScene({ agents, visible = true }) {
 }
 // src/pages/scenes/NeuralConstellationScene.tsx
 var NEURAL_THEME = {
-	active: "Processing neural pathways",
-	idle: "Awaiting signal"
+	get active() {
+		return i18nT("pages.scenes.neuralConstellationScene.tooltip_active");
+	},
+	get idle() {
+		return i18nT("pages.scenes.neuralConstellationScene.tooltip_idle");
+	}
 };
 var W$5 = 480;
 var H$5 = 320;
@@ -6091,8 +6751,12 @@ function NeuralConstellationScene({ agents, visible = true }) {
 }
 // src/pages/scenes/WizardTowerScene.tsx
 var WIZARD_THEME = {
-	active: "Casting spells",
-	idle: "Studying grimoire"
+	get active() {
+		return i18nT("pages.scenes.wizardTowerScene.tooltip_active");
+	},
+	get idle() {
+		return i18nT("pages.scenes.wizardTowerScene.tooltip_idle");
+	}
 };
 var W$4 = 480;
 var H$4 = 340;
@@ -6696,8 +7360,12 @@ function WizardTowerScene({ agents, visible = true }) {
 }
 // src/pages/scenes/UnderwaterLabScene.tsx
 var UNDERWATER_THEME = {
-	active: "Exploring the deep",
-	idle: "Surfacing for air"
+	get active() {
+		return i18nT("pages.scenes.underwaterLabScene.tooltip_active");
+	},
+	get idle() {
+		return i18nT("pages.scenes.underwaterLabScene.tooltip_idle");
+	}
 };
 var W$3 = 480;
 var H$3 = 340;
@@ -6796,12 +7464,12 @@ var COL$1 = {
 	warningGlow: "rgba(255,153,0,0.1)"
 };
 var SONAR_PINGS = [
-	"Scanning…",
-	"All clear",
-	"Signal OK",
-	"Depth: 200m",
-	"Sync done",
-	"Data recv"
+	"pages.scenes.underwaterLabScene.scanning",
+	"pages.scenes.underwaterLabScene.all_clear",
+	"pages.scenes.underwaterLabScene.signal_ok",
+	"pages.scenes.underwaterLabScene.depth_200m",
+	"pages.scenes.underwaterLabScene.sync_done",
+	"pages.scenes.underwaterLabScene.data_recv"
 ];
 function UnderwaterLabScene({ agents, visible = true }) {
 	const canvasRef = useRef(null);
@@ -7009,7 +7677,7 @@ function UnderwaterLabScene({ agents, visible = true }) {
 				X.fillRect((dx + 5) * S$4, (dy - 10) * S$4, 30 * S$4, 30 * S$4);
 			}
 			if (occupied && t % 20 === idx * 2) spawnBubble(dx + 10 + Math.random() * 20, dy - 5);
-			if (!occupied) drawLabel(T, "vacant", (dx + 20) * S$4, (dy + 5) * S$4, {
+			if (!occupied) drawLabel(T, i18nT("pages.scenes.underwaterLabScene.vacant"), (dx + 20) * S$4, (dy + 5) * S$4, {
 				role: "label",
 				color: "#556",
 				bgColor: COL$1.metalDark,
@@ -7288,7 +7956,7 @@ function UnderwaterLabScene({ agents, visible = true }) {
 					if (dv.activity === "entering") dv.activity = "dome";
 					if (dv.activity === "sonar" || dv.activity === "tube") {
 						dv.actTimer++;
-						if (dv.activity === "sonar" && dv.actTimer === 1) sonarMsgRef.current = SONAR_PINGS[Math.random() * SONAR_PINGS.length | 0];
+						if (dv.activity === "sonar" && dv.actTimer === 1) sonarMsgRef.current = i18nT(SONAR_PINGS[Math.random() * SONAR_PINGS.length | 0]);
 						if (dv.activity === "sonar" && dv.actTimer > 300) {
 							const dp = DOME_POSITIONS[dv.domeIdx];
 							dv.tx = dp.x + 20;
@@ -8206,8 +8874,12 @@ function drawWaterCooler(d, x, y) {
 }
 // src/pages/scenes/mission-control/MissionControlScene.tsx
 var MC_THEME = {
-	active: "Vibe coding",
-	idle: "Doomscrolling TikTok"
+	get active() {
+		return i18nT("pages.scenes.missionControl.missionControlScene.tooltip_active");
+	},
+	get idle() {
+		return i18nT("pages.scenes.missionControl.missionControlScene.tooltip_idle");
+	}
 };
 function MissionControlScene({ agents, visible = true }) {
 	const canvasRef = useRef(null);
@@ -8812,8 +9484,12 @@ function MissionControlScene({ agents, visible = true }) {
 * activities at randomized intervals.
 */
 var SERENGETI_THEME = {
-	active: "On the move",
-	idle: "Resting"
+	get active() {
+		return i18nT("pages.scenes.wateringHoleScene.tooltip_active");
+	},
+	get idle() {
+		return i18nT("pages.scenes.wateringHoleScene.tooltip_idle");
+	}
 };
 var W$2 = 480;
 var H$2 = 340;
@@ -9555,8 +10231,12 @@ function WateringHoleScene({ agents, visible = true }) {
 }
 // src/pages/scenes/GhostScene.tsx
 var GHOST_THEME = {
-	active: "Haunting the codebase",
-	idle: "Drifting through walls"
+	get active() {
+		return i18nT("pages.scenes.ghostScene.tooltip_active");
+	},
+	get idle() {
+		return i18nT("pages.scenes.ghostScene.tooltip_idle");
+	}
 };
 var W$1 = 440;
 var H$1 = 300;

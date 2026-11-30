@@ -31,6 +31,7 @@ import { render, act, fireEvent } from '@testing-library/react'
 import PandaOfficeScene from '../src/pages/scenes/PandaOfficeScene'
 import { markAgentsKnown } from '../src/hooks/sceneStateCache'
 import type { AgentSource } from '../src/hooks/useAgentSync'
+import { stubLocale } from './stubs/app-sdk'
 
 // The popover and the in-world "New session" sign reach the host only through
 // the stub SDK (tests/stubs/app-sdk.ts), so nothing dials the network.
@@ -50,7 +51,7 @@ const CLOCK = { x: 170, y: 22 }
 /* ── Recording 2D context ── */
 
 interface FillRecord { x: number; y: number; w: number; h: number; color: string }
-interface TextRecord { text: string; x: number; y: number }
+interface TextRecord { text: string; x: number; y: number; maxWidth?: number }
 
 interface Recorder {
   ctx: CanvasRenderingContext2D
@@ -91,8 +92,8 @@ function createRecorder(): Recorder {
   store.fillRect = (x: number, y: number, w: number, h: number) => {
     if (capturing) fills.push({ x, y, w, h, color: String(store.fillStyle) })
   }
-  store.fillText = (text: string, x: number, y: number) => {
-    if (capturing) texts.push({ text, x, y })
+  store.fillText = (text: string, x: number, y: number, maxWidth?: number) => {
+    if (capturing) texts.push({ text, x, y, maxWidth })
   }
   store.setLineDash = (pattern: number[]) => {
     if (capturing && pattern.length) dashes.count++
@@ -654,5 +655,42 @@ describe('PandaOfficeScene hover', () => {
     // Far corner of the floor: nobody is standing there.
     fireEvent.mouseMove(canvas, { clientX: 5 * S, clientY: 290 * S })
     expect(view.queryByText('Waiting for CR approval')).toBeNull()
+  })
+})
+
+describe('PandaOfficeScene in another language', () => {
+  it('letters the whiteboard in the active language', () => {
+    stubLocale('de')
+    const { overlay } = mount([])
+    expect(labels(overlay)).toEqual(expect.arrayContaining(['Zu erledigen', 'Aktiv', 'Fertig']))
+    expect(labels(overlay)).not.toContain('To Do')
+    // The long German header is squeezed into its third of the 60-unit board.
+    expect(textAt(overlay, 'Zu erledigen')?.maxWidth).toBe((60 / 3 - 2) * S)
+  })
+
+  it('speaks the huddle chat lines in the active language', () => {
+    stubLocale('de')
+    const { overlay } = mount(seatedCrew('huddle-de'))
+    rand = 0.9
+    fastForward(1798)
+    rand = 0.2
+    clearRecords()
+    runFrames(1)
+    expect(labels(overlay)).toContain('CR freigegeben!')
+    advanceTimers(1_300)
+    clearRecords()
+    runFrames(1)
+    expect(labels(overlay)).toContain('Raus damit! 🐼')
+  })
+
+  it('flavours the hover card in the active language', () => {
+    stubLocale('de')
+    const seated = agent({ id: 'slot-hovered-de', name: BERNADETT, running: true, detail: '3 msgs' })
+    markAgentsKnown('panda-office', [seated.id])
+    const view = mount([seated])
+    const canvas = view.getByLabelText('Panda-Büroszene')
+    const seat = { x: DESKS[0].x + 10, y: DESKS[0].y + 20 }
+    fireEvent.mouseMove(canvas, { clientX: seat.x * S, clientY: seat.y * S })
+    expect(view.getByText('Schuftet an PRs')).toBeInTheDocument()
   })
 })
