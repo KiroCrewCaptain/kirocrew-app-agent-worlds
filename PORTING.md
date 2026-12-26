@@ -48,8 +48,9 @@ adoption matches it against Kiro Crew's pin of one commit here, and the pin
 moves the built-in's version with it. `1.0.1` is the first release; `1.0.2`
 carries the wheel copy's changes up to KiroCrew `main` `2e2503671f`; `1.0.3`
 carries #42301 and #44435 after it (see
-[Synced with the wheel copy](#synced-with-the-wheel-copy)) and is the one the pin
-names.
+[Synced with the wheel copy](#synced-with-the-wheel-copy)). `1.1.0` is the first
+release with changes made here: the Hoàn Kiếm Lake scene (#5) and the translated
+text inside the scenes (#7).
 
 ## What changed, and why
 
